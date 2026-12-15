@@ -8,8 +8,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="TikFlow" />
     <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAE0ElEQVR4nO3cMY4VRxCA4bZFRkzoyEKESJzCGZfgDj4Dd+ASvggSoWUROCYmhmjE8Py03rdvpquq6/syIkbd9U8NuxK//PvbH98GNPVr9ANAJAHQmgBoTQC0JgBaEwCtCYDWBEBrAqA1AdCaAGhNALQmAFoTAK0JgNYEQGsCoDUB0JoAaE0AtCYAWhMArQmA1gRAawKgtWfRDzDL668fox+hnE/P30Q/wumWDcDA3+/yDFcMYqkADP259ue7SgxLBGDw59vOvHoIpQMw+PGqh1AyAIOfT9UQSgVg8POrFkKZ3wMY/lqq3FeJAKocJj+rcG+pP4EqHCAPy/5JlHYDGP61ZL3PlAFkPSzuk/Fe0wWQ8ZA4Trb7TRVAtsPhHJnuOVUAMFuaADK9FThflvtOEUCWw2CuDPceHkCGQyBO9P2HBwCRQgOIrp8cIufABqC1sAC8/dmLmgcbgNZCAvD255qIubABaG16AN7+PGT2fNgAtCYAWpsagM8fHmPmnNgAtCYAWhMArU0LwPc/t5g1LzYArQmA1gRAawK4w5eXb6MfgTsJ4E4iqE0AB/jy8q0QihLAgURQjwAOZhvUIoCDvfrw/vMYtkEVAjjBPgIh5CaAk7z68P6zbZCfAE5mG+QmgAlsg7wEMJFtkI8AJtsiGMM2yEAAAS4/iYQQRwCBbIN4AghmG8QSQBK2QQwBJGIbzCeAhGyDeQSQ1GUEQjiHABLbfxKNYRucQQAF2AbnEUARtsE5BFCMbXAsARS0j2AM2+AeAijq2ieREG4ngOJsg/sIYAG2wdMJYCG2we0EsBjb4DYCWJRt8DgCWNi1CITwMwEs7vKTaAzbYE8ATdgG1wmgEdvgvwTQkG3ww7PoB2C+v9/9+fv+zy/++SvqUcIJoJHLwR+j9/CPIYA2vPWvE8DivPUfJoCFeev/Pz8FWpThfxwbYDEG/zY2wEIM/+1sgAUY/KezAYoz/PexAYoy+MewAQoy/MexAYrZD7/Bv58AivDWP4cACvDWP48AEvPWP58AkvLWn8NPgRIy/PPYAIkY/PlsgCQMfwwbIJjBj2UDBDL88WyAAAY/DxtgMsOfiw0w0Tb8Bj8PAUzgrZ+XAE7mrZ+bAE7irV+DAE7grV+HnwIdzPDXYgMczODXYgMcyPDXYwMcwODXZQPcyfDXJoA7GP76BEBrAqA1AdDatAA+PX8z669iAbPmxQagNQHQmgBobWoA/h3AY8ycExuA1gRAa9MD8BnEQ2bPhw1AayEB2AJcEzEXNgCthQVgC7AXNQ82AK2FBmALMEbsHNgAtBYegC3QW/T9hwcwRvwhECPDvacIYIwch8E8We47TQAQIVUAWd4KnCvTPacKYIxch8Pxst1vugDGyHdIHCPjvaYMYIych8XTZb3P1P857nZor79+DH4Snirr4G/SboC97IfIdRXurUQAY9Q4TH6ocl+pP4Eu+STKr8rgb0oFsBFCPtUGf1MygI0Q4lUd/E3pADZCmK/64G+WCGCzvxQxHG+Vod9bKoC9y8sSxO1WHPhLywZwqcNlcrsyvweAMwiA1gRAawKgNQHQmgBoTQC0JgBaEwCtCYDWBEBrAqA1AdCaAGhNALQmAFoTAK0JgNYEQGsCoDUB0JoAaE0AtCYAWvsOCsyza0uHlCoAAAAASUVORK5CYII=" />
-  <title>TikFlow Studio — Quản Lý Nhiều Tài Khoản TikTok, Thiết Kế Video &amp; Lên Lịch Đăng Bài</title>
-  <meta name="description" content="Nền tảng quản lý đa kênh TikTok toàn diện: thiết kế video dọc 9:16 với vùng an toàn TikTok, gắn thẻ giỏ hàng TikTok Shop và lên lịch đăng chéo tự động theo khung giờ vàng." />
+  <title>TikFlow — Quản Lý Nhiều Tài Khoản &amp; Lên Lịch Đăng Video TikTok</title>
+  <meta name="description" content="Công cụ gọn nhẹ giúp quản lý nhiều tài khoản TikTok, tải video từ máy và lên lịch đăng bài đa kênh theo ngày giờ." />
   <style>
 :root {
   --background: #f6f7f9;
@@ -974,7 +974,7 @@ input[type="range"] {
     bottom: 0;
     z-index: 40;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     background: var(--card);
     border-top: 1px solid var(--border);
     padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
@@ -1030,25 +1030,22 @@ input[type="range"] {
         <div class="brand-block">
           <div class="brand-mark" aria-hidden="true">TF</div>
           <div>
-            <h1 class="brand-title">TikFlow Studio</h1>
-            <p class="brand-sub">Quản lý đa kênh · Thiết kế video 9:16 · Lên lịch tự động</p>
+            <h1 class="brand-title">TikFlow</h1>
+            <p class="brand-sub">Quản lý nhiều tài khoản &amp; Lên lịch đăng video TikTok</p>
           </div>
         </div>
 
         <div class="header-actions">
           <label for="globalAccountSelect" class="sr-only">Lọc theo tài khoản TikTok</label>
           <select id="globalAccountSelect" class="select select-auto">
-            <option value="all">Tất cả tài khoản (4)</option>
+            <option value="all">Tất cả tài khoản</option>
           </select>
 
           <button id="btnToggleTheme" type="button" class="btn btn-secondary" title="Chuyển giao diện Sáng / Tối">
             Giao diện: Tự động
           </button>
-          <button id="btnQuickDesign" type="button" class="btn btn-secondary">
-            + Thiết kế Video
-          </button>
           <button id="btnQuickSchedule" type="button" class="btn btn-primary">
-            + Lên lịch đăng ngay
+            + Lên lịch đăng video
           </button>
           <button id="btnResetDemo" type="button" class="btn">
             Khôi phục mẫu
@@ -1060,14 +1057,8 @@ input[type="range"] {
         <button id="tabBtnScheduler" type="button" data-tab="scheduler" class="tab-btn active">
           Lịch Đăng &amp; Hàng Đợi
         </button>
-        <button id="tabBtnStudio" type="button" data-tab="studio" class="tab-btn">
-          Xưởng Thiết Kế Video 9:16
-        </button>
         <button id="tabBtnAccounts" type="button" data-tab="accounts" class="tab-btn">
           Quản Lý Tài Khoản
-        </button>
-        <button id="tabBtnAnalytics" type="button" data-tab="analytics" class="tab-btn">
-          Phân Tích &amp; Giờ Vàng
         </button>
       </nav>
     </header>
@@ -1081,16 +1072,16 @@ input[type="range"] {
             <div id="kpiActiveChannels" class="kpi-value tabular-nums">0</div>
           </div>
           <div class="card kpi-card">
-            <div class="kpi-label">Bài chờ đăng tuần này</div>
+            <div class="kpi-label">Video chờ đăng</div>
             <div id="kpiScheduledCount" class="kpi-value tabular-nums text-primary">0</div>
           </div>
           <div class="card kpi-card">
-            <div class="kpi-label">Đã xuất bản thành công</div>
+            <div class="kpi-label">Đã đăng thành công</div>
             <div id="kpiPublishedCount" class="kpi-value tabular-nums text-success">0</div>
           </div>
           <div class="card kpi-card">
-            <div class="kpi-label">Video đã thiết kế</div>
-            <div id="kpiDesignsCount" class="kpi-value tabular-nums">0</div>
+            <div class="kpi-label">Tổng bài trong lịch</div>
+            <div id="kpiTotalPostsCount" class="kpi-value tabular-nums">0</div>
           </div>
         </div>
 
@@ -1101,9 +1092,6 @@ input[type="range"] {
             </button>
             <button id="subViewQueueBtn" type="button" data-subview="queue" class="pill-btn">
               Danh sách Hàng đợi
-            </button>
-            <button id="subViewLibraryBtn" type="button" data-subview="library" class="pill-btn">
-              Thư viện Video đã thiết kế
             </button>
           </div>
 
@@ -1117,7 +1105,7 @@ input[type="range"] {
               <option value="processing">Đang xử lý</option>
             </select>
             <label for="schedSearchInput" class="sr-only">Tìm kiếm bài đăng</label>
-            <input id="schedSearchInput" type="search" class="input" style="width: 220px;" placeholder="Tìm caption, hashtag, sản phẩm..." />
+            <input id="schedSearchInput" type="search" class="input" style="width: 220px;" placeholder="Tìm caption, tên video..." />
           </div>
         </div>
 
@@ -1128,7 +1116,7 @@ input[type="range"] {
               <strong id="calendarWeekLabel" class="tabular-nums" style="font-size: 13px;">Tuần hiện tại</strong>
               <button id="btnNextWeek" type="button" class="btn">Tuần sau →</button>
             </div>
-            <span class="muted-text">Mẹo: Nhấn nút <strong>+</strong> ở bất kỳ ngày nào để lên lịch nhanh.</span>
+            <span class="muted-text">Nhấn nút <strong>+</strong> ở bất kỳ ngày nào để lên lịch đăng video.</span>
           </div>
           <div id="calendarGrid" class="calendar-grid"></div>
         </div>
@@ -1140,9 +1128,9 @@ input[type="range"] {
                 <tr>
                   <th>Video &amp; Nội dung</th>
                   <th>Tài khoản</th>
-                  <th>Giờ đăng</th>
+                  <th>Thời gian đăng</th>
                   <th>Trạng thái</th>
-                  <th>Giỏ hàng / Quyền</th>
+                  <th>Quyền / Sản phẩm</th>
                   <th style="text-align: right;">Thao tác</th>
                 </tr>
               </thead>
@@ -1150,351 +1138,25 @@ input[type="range"] {
             </table>
           </div>
         </div>
-
-        <div id="schedLibraryWrap" class="workspace-view hidden">
-          <div class="week-bar">
-            <span class="muted-text">Tất cả video bạn đã thiết kế và lưu từ Xưởng Thiết Kế 9:16.</span>
-            <button id="btnNewDesignFromLib" type="button" class="btn btn-primary">+ Tạo thiết kế mới</button>
-          </div>
-          <div id="designLibraryGrid" class="library-grid"></div>
-        </div>
       </section>
 
-      <!-- SECTION 2: VIDEO DESIGN STUDIO 9:16 -->
-      <section id="viewStudio" class="workspace-view hidden">
-        <div class="studio-grid">
-          <div class="card studio-preview-panel">
-            <div class="week-bar">
-              <div>
-                <h2 style="margin:0; font-size:14px;">Khung hình TikTok 9:16 (1080×1920)</h2>
-                <p class="muted-text" style="margin:2px 0 0;">Kéo thả trực tiếp chữ hoặc nhãn sản phẩm trên video</p>
-              </div>
-              <label class="checkbox-label">
-                <input id="chkSafeZone" type="checkbox" checked />
-                <span>Vùng an toàn</span>
-              </label>
-            </div>
-
-            <div class="canvas-center">
-              <div class="canvas-frame">
-                <canvas id="studioCanvas" width="360" height="640" class="canvas-stage"></canvas>
-              </div>
-
-              <div class="playback-bar">
-                <div class="playback-row">
-                  <div class="toolbar-group">
-                    <button id="btnPlayPause" type="button" class="btn btn-primary">▶ Phát thử</button>
-                    <button id="btnRestartPreview" type="button" class="btn">↺ Đầu</button>
-                  </div>
-                  <label class="checkbox-label">
-                    <input id="chkLoopPlay" type="checkbox" checked />
-                    <span>Lặp lại</span>
-                  </label>
-                  <span id="studioTimeReadout" class="tabular-nums" style="font-family: monospace; font-size: 12px;">0.0s / 9.0s</span>
-                </div>
-                <input id="studioScrubber" type="range" min="0" max="9" step="0.05" value="0" />
-              </div>
-            </div>
-
-            <div style="border-top: 1px solid var(--card-border); padding-top: 12px; display:flex; flex-direction:column; gap:10px;">
-              <div class="week-bar">
-                <strong style="font-size: 12px;">Timeline Phân Cảnh (<span id="sceneCountLabel">3</span> cảnh)</strong>
-                <div class="toolbar-group">
-                  <button id="btnAddScene" type="button" class="btn btn-sm btn-secondary">+ Thêm cảnh</button>
-                  <button id="btnDupScene" type="button" class="btn btn-sm">Nhân bản</button>
-                </div>
-              </div>
-              <div id="sceneTimelineList" class="timeline-strip"></div>
-            </div>
-          </div>
-
-          <div class="card studio-inspector-panel">
-            <div class="week-bar" style="border-bottom: 1px solid var(--card-border); padding-bottom: 12px;">
-              <div style="flex: 1; min-width: 210px;">
-                <label for="projectTitleInput" class="field-label">Tên dự án video</label>
-                <input id="projectTitleInput" type="text" class="input" value="Review Bún Bò Huế Phố Cổ" />
-              </div>
-              <div class="toolbar-group">
-                <button id="btnSaveDesign" type="button" class="btn btn-secondary">Lưu vào Thư viện</button>
-                <button id="btnExportPng" type="button" class="btn">Tải Poster PNG</button>
-                <button id="btnExportVideo" type="button" class="btn btn-secondary">Xuất Video</button>
-                <button id="btnPushToScheduler" type="button" class="btn btn-primary">Đẩy sang Lên Lịch →</button>
-              </div>
-            </div>
-
-            <div class="inspector-tabs">
-              <button id="inspTabTemplates" type="button" data-inspector="templates" class="pill-btn active">Mẫu Viral</button>
-              <button id="inspTabMedia" type="button" data-inspector="media" class="pill-btn">Nền &amp; Media</button>
-              <button id="inspTabText" type="button" data-inspector="text" class="pill-btn">Chữ &amp; Hook</button>
-              <button id="inspTabStickers" type="button" data-inspector="stickers" class="pill-btn">Nhãn &amp; Giỏ Hàng</button>
-              <button id="inspTabAudio" type="button" data-inspector="audio" class="pill-btn">Âm thanh &amp; Kịch bản</button>
-            </div>
-
-            <div id="inspTemplates" class="inspector-panel">
-              <p class="muted-text" style="margin:0 0 10px;">Chọn nhanh mẫu cấu trúc video chuẩn chuyển đổi cao (tự động điền phân cảnh, chữ Hook và thẻ sản phẩm):</p>
-              <div id="templateGrid" class="template-grid"></div>
-            </div>
-
-            <div id="inspMedia" class="inspector-panel hidden" style="display:flex; flex-direction:column; gap:14px;">
-              <div class="form-grid-2">
-                <div>
-                  <label for="sceneLabelInput" class="field-label">Tên phân cảnh hiện tại</label>
-                  <input id="sceneLabelInput" type="text" class="input" />
-                </div>
-                <div class="form-grid-2">
-                  <div>
-                    <label for="sceneDurationInput" class="field-label">Thời lượng (giây)</label>
-                    <input id="sceneDurationInput" type="number" min="1" max="30" step="0.5" class="input tabular-nums" />
-                  </div>
-                  <div>
-                    <label for="sceneTransitionSelect" class="field-label">Chuyển cảnh</label>
-                    <select id="sceneTransitionSelect" class="select">
-                      <option value="cut">Cắt nhanh (Cut)</option>
-                      <option value="fade">Mờ dần (Fade)</option>
-                      <option value="slide">Trượt lên (Slide Up)</option>
-                      <option value="zoom">Phóng to (Zoom In)</option>
-                    </select>
-                  </div>
-                </div>
-              </div>
-
-              <div>
-                <div class="field-label">Bảng màu nền chuyển động (Canvas Theme)</div>
-                <div id="themeSwatchGrid" class="swatch-grid"></div>
-              </div>
-
-              <div class="panel-box">
-                <div class="week-bar">
-                  <div>
-                    <strong style="font-size:12px;">Tải lên ảnh / video thực tế cho cảnh này</strong>
-                    <div class="muted-text">Hỗ trợ JPG, PNG, MP4, WebM hiển thị trực tiếp trên khung 9:16</div>
-                  </div>
-                  <div class="toolbar-group">
-                    <label class="btn btn-primary" style="cursor:pointer;">
-                      Chọn tệp Media
-                      <input id="mediaFileInput" type="file" accept="image/*,video/*" class="hidden" />
-                    </label>
-                    <button id="btnClearSceneMedia" type="button" class="btn">Xóa media</button>
-                  </div>
-                </div>
-                <div id="mediaFileStatus" class="muted-text" style="margin-top:8px;">Đang dùng nền đồ họa động theo chủ đề.</div>
-              </div>
-
-              <div class="form-grid-3">
-                <label class="field-label">
-                  <span>Độ sáng (<span id="valBrightness" class="tabular-nums">100%</span>)</span>
-                  <input id="rngBrightness" type="range" min="50" max="150" value="100" style="width:100%;" />
-                </label>
-                <label class="field-label">
-                  <span>Độ tương phản (<span id="valContrast" class="tabular-nums">100%</span>)</span>
-                  <input id="rngContrast" type="range" min="60" max="150" value="100" style="width:100%;" />
-                </label>
-                <label class="field-label">
-                  <span>Tối viền (<span id="valVignette" class="tabular-nums">35%</span>)</span>
-                  <input id="rngVignette" type="range" min="0" max="90" value="35" style="width:100%;" />
-                </label>
-              </div>
-            </div>
-
-            <div id="inspText" class="inspector-panel hidden" style="display:flex; flex-direction:column; gap:12px;">
-              <div>
-                <label for="txtHookInput" class="field-label">Chữ Hook chính (3 giây đầu)</label>
-                <textarea id="txtHookInput" rows="2" class="textarea"></textarea>
-              </div>
-              <div>
-                <label for="txtSubtitleInput" class="field-label">Phụ đề / Caption tự động</label>
-                <textarea id="txtSubtitleInput" rows="2" class="textarea"></textarea>
-              </div>
-              <div class="form-grid-3">
-                <div>
-                  <label for="selTextStyle" class="field-label">Kiểu chữ TikTok</label>
-                  <select id="selTextStyle" class="select">
-                    <option value="tiktok-box">Hộp TikTok Nổi Bật</option>
-                    <option value="editorial-stroke">Viền Đậm Editorial</option>
-                    <option value="contrast-pill">Badge Nền Tương Phản</option>
-                    <option value="minimal-clean">Tối Giản Hiện Đại</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="selTextAnim" class="field-label">Hiệu ứng xuất hiện</label>
-                  <select id="selTextAnim" class="select">
-                    <option value="pop">Bật nảy (Pop-in)</option>
-                    <option value="typewriter">Gõ chữ (Typewriter)</option>
-                    <option value="slide-up">Trượt lên (Slide-up)</option>
-                    <option value="pulse">Nhấn nhịp (Pulse)</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="rngFontSize" class="field-label">Cỡ chữ (<span id="valFontSize" class="tabular-nums">24</span>px)</label>
-                  <input id="rngFontSize" type="range" min="16" max="38" value="24" style="width:100%;" />
-                </div>
-              </div>
-              <div class="form-grid-2">
-                <label class="field-label">
-                  <span>Vị trí ngang X (<span id="valTextX" class="tabular-nums">50%</span>)</span>
-                  <input id="rngTextX" type="range" min="15" max="85" value="50" style="width:100%;" />
-                </label>
-                <label class="field-label">
-                  <span>Vị trí dọc Y (<span id="valTextY" class="tabular-nums">28%</span>)</span>
-                  <input id="rngTextY" type="range" min="12" max="78" value="28" style="width:100%;" />
-                </label>
-              </div>
-              <div class="toolbar-group">
-                <span class="muted-text">Căn nhanh:</span>
-                <button id="btnAlignTop" type="button" data-align="top" class="btn btn-sm quick-align-btn">Trên (An toàn)</button>
-                <button id="btnAlignCenter" type="button" data-align="center" class="btn btn-sm quick-align-btn">Giữa màn hình</button>
-                <button id="btnAlignLower" type="button" data-align="lower" class="btn btn-sm quick-align-btn">Phía trên Caption</button>
-              </div>
-            </div>
-
-            <div id="inspStickers" class="inspector-panel hidden" style="display:flex; flex-direction:column; gap:12px;">
-              <div class="panel-box week-bar">
-                <div>
-                  <strong style="font-size:12px;">Thẻ Sản Phẩm TikTok Shop</strong>
-                  <div class="muted-text">Hiển thị thẻ sản phẩm &amp; giá khuyến mãi trên video (kéo thả được)</div>
-                </div>
-                <input id="chkShowShopCard" type="checkbox" style="width:18px; height:18px;" />
-              </div>
-
-              <div class="form-grid-3">
-                <div style="grid-column: span 2;">
-                  <label for="inpShopProductName" class="field-label">Tên sản phẩm ghim giỏ hàng</label>
-                  <input id="inpShopProductName" type="text" class="input" />
-                </div>
-                <div>
-                  <label for="inpShopPrice" class="field-label">Giá bán (VNĐ)</label>
-                  <input id="inpShopPrice" type="text" class="input" />
-                </div>
-              </div>
-
-              <div class="form-grid-2">
-                <div>
-                  <label for="inpDealBadge" class="field-label">Nhãn ưu đãi (VD: DEAL SỐC -40%)</label>
-                  <input id="inpDealBadge" type="text" class="input" />
-                </div>
-                <div>
-                  <label for="inpCustomSticker" class="field-label">Sticker nổi bật (tùy chọn)</label>
-                  <input id="inpCustomSticker" type="text" class="input" placeholder="VD: FREESHIP XTRA, BÁN CHẠY #1" />
-                </div>
-              </div>
-
-              <div class="toolbar-group">
-                <label class="checkbox-label">
-                  <input id="chkShowCartArrow" type="checkbox" />
-                  <span>Mũi tên chỉ Giỏ hàng góc trái</span>
-                </label>
-                <label class="checkbox-label">
-                  <input id="chkShowDealBadge" type="checkbox" />
-                  <span>Hiển thị Badge Deal Sốc</span>
-                </label>
-              </div>
-            </div>
-
-            <div id="inspAudio" class="inspector-panel hidden" style="display:flex; flex-direction:column; gap:12px;">
-              <div class="panel-box week-bar">
-                <div>
-                  <strong style="font-size:12px;">Âm thanh nền tổng hợp (Beat Preview)</strong>
-                  <div class="muted-text">Bật để nghe nhịp điệu mô phỏng khi bấm "Phát thử"</div>
-                </div>
-                <label class="checkbox-label">
-                  <input id="chkEnableBeat" type="checkbox" checked />
-                  <span>Phát nhịp Beat</span>
-                </label>
-              </div>
-
-              <div>
-                <div class="field-label">Chọn nhạc Trending TikTok theo ngành hàng</div>
-                <div id="audioTrackList" class="audio-grid"></div>
-              </div>
-
-              <div>
-                <label for="txtVoiceoverScript" class="field-label">Kịch bản đọc Voiceover / Lời bình cho cảnh này</label>
-                <textarea id="txtVoiceoverScript" rows="3" class="textarea" placeholder="Ghi chú lời thoại 3 giây đầu để giữ chân người xem..."></textarea>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 3: MULTI-ACCOUNT HUB -->
+      <!-- SECTION 2: MULTI-ACCOUNT HUB -->
       <section id="viewAccounts" class="workspace-view hidden">
         <div class="card toolbar-card">
           <div class="toolbar-group">
             <button id="grpAllBtn" type="button" data-accgroup="all" class="pill-btn acc-group-btn active">Tất cả nhóm</button>
             <button id="grpShopBtn" type="button" data-accgroup="TikTok Shop" class="pill-btn acc-group-btn">TikTok Shop</button>
             <button id="grpAffBtn" type="button" data-accgroup="Affiliate" class="pill-btn acc-group-btn">Affiliate</button>
-            <button id="grpBookBtn" type="button" data-accgroup="Xây kênh & Booking" class="pill-btn acc-group-btn">Xây kênh &amp; Booking</button>
+            <button id="grpBookBtn" type="button" data-accgroup="Xây kênh" class="pill-btn acc-group-btn">Xây kênh</button>
           </div>
           <div class="toolbar-group">
             <label for="accSearchInput" class="sr-only">Tìm tài khoản TikTok</label>
             <input id="accSearchInput" type="search" class="input" style="width: 210px;" placeholder="Tìm @handle hoặc tên kênh..." />
             <button id="btnOpenTikTokApi" type="button" class="btn btn-secondary">⚙️ Kết nối TikTok API</button>
-            <button id="btnAddAccount" type="button" class="btn btn-primary">+ Thêm tài khoản TikTok</button>
+            <button id="btnAddAccount" type="button" class="btn btn-primary">+ Thêm tài khoản</button>
           </div>
         </div>
         <div id="accountsGrid" class="accounts-grid"></div>
-      </section>
-
-      <!-- SECTION 4: ANALYTICS & GOLDEN HOURS -->
-      <section id="viewAnalytics" class="workspace-view hidden">
-        <div class="kpi-grid">
-          <div class="card kpi-card">
-            <div class="kpi-label">Tổng Người theo dõi</div>
-            <div id="anaTotalFollowers" class="kpi-value tabular-nums">0</div>
-          </div>
-          <div class="card kpi-card">
-            <div class="kpi-label">Tổng Lượt thích</div>
-            <div id="anaTotalLikes" class="kpi-value tabular-nums">0</div>
-          </div>
-          <div class="card kpi-card">
-            <div class="kpi-label">Tỷ lệ tương tác TB</div>
-            <div id="anaAvgEr" class="kpi-value tabular-nums text-success">0%</div>
-          </div>
-          <div class="card kpi-card">
-            <div class="kpi-label">Khung giờ hiệu quả nhất</div>
-            <div class="kpi-value tabular-nums text-primary">20:00 - 21:30</div>
-          </div>
-        </div>
-
-        <div class="analytics-grid">
-          <div class="card" style="padding: 16px;">
-            <h2 style="margin:0; font-size:14px;">So sánh hiệu suất theo từng kênh</h2>
-            <p class="muted-text" style="margin:2px 0 12px;">Lượt theo dõi &amp; mức độ tăng trưởng giữa các tài khoản</p>
-            <canvas id="analyticsBarCanvas" width="440" height="250" style="width:100%; height:auto; display:block;"></canvas>
-          </div>
-
-          <div class="card" style="padding: 16px;">
-            <div class="week-bar" style="margin-bottom: 10px;">
-              <div>
-                <h2 style="margin:0; font-size:14px;">Bản đồ nhiệt Khung Giờ Vàng (T2 – CN)</h2>
-                <p class="muted-text" style="margin:2px 0 0;">Nhấn trực tiếp vào ô giờ vàng để tạo lịch đăng bài ngay</p>
-              </div>
-              <span class="muted-text">Thấp → Rất cao</span>
-            </div>
-            <div id="heatmapContainer" class="table-wrap"></div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div style="padding: 12px 16px; border-bottom: 1px solid var(--card-border);">
-            <h3 style="margin:0; font-size:14px;">Bảng đối chiếu chi tiết các tài khoản</h3>
-          </div>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Kênh TikTok</th>
-                  <th>Nhóm vận hành</th>
-                  <th>Followers</th>
-                  <th>Tương tác (ER)</th>
-                  <th>Khung giờ vàng</th>
-                  <th>Bài đã lên lịch</th>
-                </tr>
-              </thead>
-              <tbody id="analyticsTableBody"></tbody>
-            </table>
-          </div>
-        </div>
       </section>
     </main>
 
@@ -1502,7 +1164,7 @@ input[type="range"] {
     <div id="modalScheduler" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalSchedTitle">
       <div class="modal-dialog modal-dialog-lg">
         <div class="modal-head">
-          <h3 id="modalSchedTitle" class="modal-title">Lên lịch đăng Video TikTok Đa Kênh</h3>
+          <h3 id="modalSchedTitle" class="modal-title">Lên lịch đăng Video TikTok</h3>
           <button id="btnCloseSchedModal" type="button" class="btn btn-sm">Đóng</button>
         </div>
 
@@ -1511,7 +1173,7 @@ input[type="range"] {
 
           <div>
             <div class="week-bar" style="margin-bottom: 8px;">
-              <span class="field-label" style="margin:0;">Chọn các tài khoản đăng bài (Đăng chéo đa kênh)</span>
+              <span class="field-label" style="margin:0;">Chọn tài khoản đăng bài (có thể chọn nhiều kênh)</span>
               <label class="checkbox-label">
                 <input id="chkStaggerPosts" type="checkbox" checked />
                 <span>Giãn cách giờ đăng</span>
@@ -1533,7 +1195,7 @@ input[type="range"] {
             <div class="week-bar">
               <div>
                 <strong style="font-size:12px;">Tải Video cần đăng từ iPhone / Máy tính (.mp4, .mov, .webm)</strong>
-                <div id="schedVideoFileInfo" class="muted-text">Chưa chọn file video từ máy — đang dùng video từ Xưởng Thiết Kế bên dưới.</div>
+                <div id="schedVideoFileInfo" class="muted-text">Chưa chọn file video từ máy.</div>
               </div>
               <div class="toolbar-group">
                 <label class="btn btn-primary" style="cursor:pointer;">
@@ -1547,16 +1209,7 @@ input[type="range"] {
               <video id="schedVideoPreview" controls playsinline muted style="width:90px; height:160px; object-fit:cover; border-radius:8px; border:1px solid var(--border); background:#000;"></video>
               <div class="muted-text" style="flex:1;">
                 <div>Video đã sẵn sàng để đính kèm vào lịch đăng bài.</div>
-                <div style="margin-top:4px;">Khi kết nối TikTok Content Posting API, hệ thống sẽ dùng chính tệp video này để xuất bản.</div>
               </div>
-            </div>
-          </div>
-
-          <div>
-            <label for="selAttachDesign" class="field-label">Hoặc đính kèm Video đã thiết kế từ Xưởng 9:16</label>
-            <div class="toolbar-group">
-              <select id="selAttachDesign" class="select" style="flex:1;"></select>
-              <button id="btnOpenDesignFromModal" type="button" class="btn btn-secondary">Sửa trong Xưởng</button>
             </div>
           </div>
 
@@ -1566,37 +1219,34 @@ input[type="range"] {
               <input id="inpSchedDate" type="date" required class="input" />
             </div>
             <div>
-              <label for="inpSchedTime" class="field-label">Giờ đăng bắt đầu</label>
+              <label for="inpSchedTime" class="field-label">Giờ đăng</label>
               <input id="inpSchedTime" type="time" required class="input" />
             </div>
           </div>
 
           <div class="toolbar-group">
-            <span class="muted-text">Giờ vàng gợi ý:</span>
-            <button id="gh1130" type="button" data-ghour="11:30" class="btn btn-sm golden-hour-btn tabular-nums">11:30 (Nghỉ trưa)</button>
-            <button id="gh1800" type="button" data-ghour="18:00" class="btn btn-sm golden-hour-btn tabular-nums">18:00 (Tan tầm)</button>
-            <button id="gh2000" type="button" data-ghour="20:00" class="btn btn-sm golden-hour-btn tabular-nums">20:00 (Giải trí)</button>
-            <button id="gh2130" type="button" data-ghour="21:30" class="btn btn-sm golden-hour-btn tabular-nums">21:30 (Chốt đơn Shop)</button>
+            <span class="muted-text">Chọn nhanh giờ đăng:</span>
+            <button id="gh1130" type="button" data-ghour="11:30" class="btn btn-sm golden-hour-btn tabular-nums">11:30</button>
+            <button id="gh1800" type="button" data-ghour="18:00" class="btn btn-sm golden-hour-btn tabular-nums">18:00</button>
+            <button id="gh2000" type="button" data-ghour="20:00" class="btn btn-sm golden-hour-btn tabular-nums">20:00</button>
+            <button id="gh2130" type="button" data-ghour="21:30" class="btn btn-sm golden-hour-btn tabular-nums">21:30</button>
           </div>
 
           <div>
             <div class="week-bar" style="margin-bottom: 6px;">
               <label for="txtSchedCaption" class="field-label" style="margin:0;">Caption &amp; Hashtag</label>
               <div class="toolbar-group">
-                <button id="btnInsertHook" type="button" class="btn btn-sm">+ Mẫu Hook chuyển đổi</button>
-                <button id="tagFoodBtn" type="button" data-tagcat="food" class="btn btn-sm hash-gen-btn">#ẨmThực</button>
-                <button id="tagFashionBtn" type="button" data-tagcat="fashion" class="btn btn-sm hash-gen-btn">#ThờiTrang</button>
-                <button id="tagTechBtn" type="button" data-tagcat="tech" class="btn btn-sm hash-gen-btn">#CôngNghệ</button>
                 <button id="tagShopBtn" type="button" data-tagcat="shop" class="btn btn-sm hash-gen-btn">#TikTokShop</button>
+                <button id="tagTrendBtn" type="button" data-tagcat="trend" class="btn btn-sm hash-gen-btn">#XuHướng</button>
               </div>
             </div>
-            <textarea id="txtSchedCaption" rows="3" required class="textarea" placeholder="Nhập mô tả video thu hút cùng hashtag..."></textarea>
+            <textarea id="txtSchedCaption" rows="3" required class="textarea" placeholder="Nhập mô tả video và hashtag..."></textarea>
           </div>
 
           <div class="form-grid-2">
             <div>
-              <label for="inpSchedProduct" class="field-label">Sản phẩm TikTok Shop / Affiliate (nếu có)</label>
-              <input id="inpSchedProduct" type="text" class="input" placeholder="VD: Set Áo Thun Boxy Local Brand" />
+              <label for="inpSchedProduct" class="field-label">Ghi chú sản phẩm / Link (nếu có)</label>
+              <input id="inpSchedProduct" type="text" class="input" placeholder="VD: Áo thun Local Brand" />
             </div>
             <div class="form-grid-2">
               <div>
@@ -1655,33 +1305,33 @@ input[type="range"] {
 
           <div class="form-grid-2">
             <div>
-              <label for="inpAccNiche" class="field-label">Ngành hàng / Chủ đề</label>
-              <input id="inpAccNiche" type="text" required class="input" placeholder="VD: Mỹ phẩm & Skincare" />
+              <label for="inpAccNiche" class="field-label">Chủ đề kênh</label>
+              <input id="inpAccNiche" type="text" required class="input" placeholder="VD: Thời trang / Review" />
             </div>
             <div>
               <label for="selAccGroup" class="field-label">Nhóm vận hành</label>
               <select id="selAccGroup" class="select">
                 <option value="TikTok Shop">TikTok Shop</option>
                 <option value="Affiliate">Affiliate</option>
-                <option value="Xây kênh & Booking">Xây kênh &amp; Booking</option>
+                <option value="Xây kênh">Xây kênh</option>
               </select>
             </div>
           </div>
 
           <div class="form-grid-2">
             <div>
-              <label for="inpAccGolden" class="field-label">Khung giờ vàng mặc định</label>
+              <label for="inpAccGolden" class="field-label">Giờ đăng hay dùng</label>
               <input id="inpAccGolden" type="text" value="11:30, 20:00" class="input" />
             </div>
             <div>
-              <label for="inpAccProxy" class="field-label">Proxy / Vùng IP (Ghi chú)</label>
-              <input id="inpAccProxy" type="text" value="VN-HCM-Static01" class="input" />
+              <label for="inpAccProxy" class="field-label">Ghi chú thiết bị / IP</label>
+              <input id="inpAccProxy" type="text" value="iPhone chính" class="input" />
             </div>
           </div>
 
           <label class="checkbox-label">
             <input id="chkAccAutoPub" type="checkbox" checked />
-            <span>Bật tự động xuất bản đúng giờ qua TikTok Content API</span>
+            <span>Bật tự động xuất bản khi kết nối API</span>
           </label>
 
           <div class="modal-foot">
@@ -1701,16 +1351,16 @@ input[type="range"] {
         </div>
         <form id="formTikTokApi" class="modal-body">
           <div class="panel-box">
-            <strong style="font-size:12px;">Thông tin dùng để điền khi đăng ký trên developers.tiktok.com:</strong>
+            <strong style="font-size:12px;">Thông tin cấu hình trên developers.tiktok.com:</strong>
             <div style="margin-top:8px;">
-              <label for="inpRedirectUri" class="field-label">Redirect URI (Sao chép dán vào mục Login Kit → Redirect URI)</label>
+              <label for="inpRedirectUri" class="field-label">Redirect URI</label>
               <div class="toolbar-group">
                 <input id="inpRedirectUri" type="text" readonly class="input" style="flex:1; font-family:monospace;" />
                 <button id="btnCopyRedirectUri" type="button" class="btn btn-secondary">Sao chép URI</button>
               </div>
             </div>
             <div class="muted-text" style="margin-top:6px;">
-              Quyền cần bật (Scopes): <code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>
+              Scopes yêu cầu: <code>user.info.basic</code>, <code>user.info.stats</code>, <code>video.list</code>, <code>video.upload</code>
             </div>
           </div>
 
@@ -1720,26 +1370,29 @@ input[type="range"] {
               <input id="inpTikTokClientKey" type="text" class="input" placeholder="Nhập Client Key từ TikTok Developers" />
             </div>
             <div>
-              <label for="inpBackendApiUrl" class="field-label">Backend API URL (Tùy chọn để tự đăng ngầm)</label>
-              <input id="inpBackendApiUrl" type="url" class="input" placeholder="https://your-backend.vercel.app/api/tiktok" />
+              <label for="inpBackendApiUrl" class="field-label">Backend API URL (Vercel để lấy dữ liệu thật)</label>
+              <input id="inpBackendApiUrl" type="url" class="input" placeholder="https://tikflow-studio.vercel.app/api/tiktok" />
             </div>
           </div>
 
           <label class="checkbox-label">
             <input id="chkIncludePublishScope" type="checkbox" />
-            <span>Yêu cầu thêm quyền <code>video.publish</code> (chỉ bật nếu app đã được bật Direct Post)</span>
+            <span>Yêu cầu thêm quyền <code>video.publish</code> (chỉ bật nếu app đã bật Direct Post)</span>
           </label>
 
           <div id="oauthStatusBox" class="panel-box hidden">
-            <strong style="font-size:12px;" class="text-success">✓ Đã nhận mã ủy quyền OAuth (Authorization Code) từ TikTok</strong>
+            <strong style="font-size:12px;" class="text-success">✓ Đã nhận mã ủy quyền OAuth từ TikTok</strong>
             <div id="oauthCodeText" class="muted-text" style="margin-top:4px; word-break:break-all; font-family:monospace;"></div>
           </div>
 
           <div class="modal-foot" style="justify-content:space-between; flex-wrap:wrap;">
-            <button id="btnStartTikTokOAuth" type="button" class="btn btn-secondary">🔗 Đăng nhập &amp; Ủy quyền TikTok thật</button>
+            <div class="toolbar-group">
+              <button id="btnStartTikTokOAuth" type="button" class="btn btn-secondary">🔗 Đăng nhập TikTok thật</button>
+              <button id="btnSyncRealData" type="button" class="btn btn-secondary">🔄 Đồng bộ dữ liệu</button>
+            </div>
             <div class="toolbar-group">
               <button id="btnCancelApiModal" type="button" class="btn">Hủy</button>
-              <button type="submit" class="btn btn-primary">Lưu cấu hình API</button>
+              <button type="submit" class="btn btn-primary">Lưu cấu hình</button>
             </div>
           </div>
         </form>
@@ -1753,17 +1406,9 @@ input[type="range"] {
         <span class="mob-tab-ico" aria-hidden="true">📅</span>
         <span>Lịch đăng</span>
       </button>
-      <button id="mobTabStudio" type="button" data-tab="studio" class="mob-tab-btn">
-        <span class="mob-tab-ico" aria-hidden="true">🎬</span>
-        <span>Thiết kế</span>
-      </button>
       <button id="mobTabAccounts" type="button" data-tab="accounts" class="mob-tab-btn">
         <span class="mob-tab-ico" aria-hidden="true">👥</span>
         <span>Tài khoản</span>
-      </button>
-      <button id="mobTabAnalytics" type="button" data-tab="analytics" class="mob-tab-btn">
-        <span class="mob-tab-ico" aria-hidden="true">📊</span>
-        <span>Giờ vàng</span>
       </button>
     </nav>
   </div>
@@ -1772,8 +1417,9 @@ input[type="range"] {
 (function () {
   'use strict';
 
-  const STORAGE_KEY = 'tikflow_workspace_app_v1';
+  const STORAGE_KEY = 'tikflow_simple_state_v1';
   const THEME_KEY = 'tikflow_workspace_theme';
+  const API_CFG_KEY = 'tikflow_tiktok_api_cfg_v1';
 
   const safeStorage = {
     get(key) {
@@ -1787,23 +1433,6 @@ input[type="range"] {
     }
   };
 
-  function readThemeTokens() {
-    const cs = getComputedStyle(document.documentElement);
-    const pick = (v, fb) => (cs.getPropertyValue(v) || '').trim() || fb;
-    return {
-      card: pick('--card', '#ffffff'),
-      border: pick('--border', '#d8dee9'),
-      foreground: pick('--foreground', '#111827'),
-      muted: pick('--muted-foreground', '#5b6474'),
-      primary: pick('--primary', '#e11d48'),
-      success: pick('--success', '#15803d'),
-      chart1: pick('--chart-1', '#e11d48'),
-      chart2: pick('--chart-2', '#0284c7'),
-      chart3: pick('--chart-3', '#16a34a'),
-      chart4: pick('--chart-4', '#d97706')
-    };
-  }
-
   function applyThemePreference(mode) {
     const root = document.documentElement;
     root.classList.remove('theme-light', 'theme-dark');
@@ -1814,7 +1443,6 @@ input[type="range"] {
       btn.textContent = mode === 'light' ? 'Giao diện: Sáng' : mode === 'dark' ? 'Giao diện: Tối' : 'Giao diện: Tự động';
     }
     safeStorage.set(THEME_KEY, mode);
-    if (state && state.activeTab === 'analytics') drawAnalyticsBarChart();
   }
 
   function formatYMD(d) {
@@ -1841,115 +1469,26 @@ input[type="range"] {
   const TODAY = new Date();
   const THIS_MONDAY = getMondayOfWeek(TODAY);
 
-  const VIDEO_THEMES = [
-    { id: 'foodie-terra', name: 'Ẩm thực Ấm áp', c1: '#431407', c2: '#c2410c', accent: '#fbbf24' },
-    { id: 'studio-dark', name: 'Studio Đen Sang', c1: '#09090b', c2: '#27272a', accent: '#fb7185' },
-    { id: 'cyber-tech', name: 'Công nghệ Neon', c1: '#042f2e', c2: '#0f172a', accent: '#22d3ee' },
-    { id: 'matcha-minimal', name: 'Matcha Tối Giản', c1: '#14532d', c2: '#365314', accent: '#bef264' },
-    { id: 'warm-editorial', name: 'Tạp chí Thời trang', c1: '#3b0764', c2: '#831843', accent: '#fde047' }
-  ];
-
-  const AUDIO_TRACKS = [
-    { id: 'tr-1', title: 'Phố Lên Đèn (Speed Up)', bpm: 124, niche: 'Ẩm thực & Vlog', baseHz: 220 },
-    { id: 'tr-2', title: 'Cyber Unboxing Beat 2026', bpm: 128, niche: 'Công nghệ & Review', baseHz: 196 },
-    { id: 'tr-3', title: 'Sài Gòn Chill Lo-fi Mix', bpm: 96, niche: 'Lifestyle & Du lịch', baseHz: 174 },
-    { id: 'tr-4', title: 'Runway Catwalk Bass', bpm: 118, niche: 'Thời trang & Lookbook', baseHz: 246 },
-    { id: 'tr-5', title: 'Flash Sale Countdown Groove', bpm: 132, niche: 'TikTok Shop Chốt Đơn', baseHz: 261 }
-  ];
-
-  const VIRAL_TEMPLATES = [
-    {
-      id: 'tpl-food',
-      name: 'Review Ẩm Thực 3 Bước',
-      desc: 'Hook 3s đầu + Cận cảnh món ăn + Địa chỉ & Giỏ hàng',
-      audioId: 'tr-1',
-      scenes: [
-        { label: 'Cảnh 1: Hook 3s đầu', duration: 3, transition: 'cut', themeId: 'foodie-terra', hook: 'Đừng ăn Bún Bò Huế ở đây nếu bạn sợ NGHIỆN!', subtitle: 'Quán gia truyền 30 năm ngay phố cổ ít người biết', textStyle: 'tiktok-box', textAnim: 'pop', fontSize: 24, textX: 50, textY: 26, showShopCard: false, shopProduct: 'Voucher Combo Bún Bò Đặc Biệt', shopPrice: '59.000đ', dealBadge: 'GIẢM 35%', showDealBadge: true, showCartArrow: false, customSticker: 'TOP 1 PHỐ CỔ', voiceover: 'Mọi người nhìn tô bún bò đầy ụ topping này xem...' },
-        { label: 'Cảnh 2: Cận cảnh món', duration: 3.5, transition: 'zoom', themeId: 'foodie-terra', hook: 'Nước dùng ninh xương 12 tiếng đậm đà', subtitle: 'Chả cua tự làm dai sần sật, gân bò mềm tan', textStyle: 'contrast-pill', textAnim: 'slide-up', fontSize: 22, textX: 50, textY: 32, showShopCard: true, shopProduct: 'Voucher Combo Bún Bò Đặc Biệt', shopPrice: '59.000đ', dealBadge: 'DEAL TRƯA -35%', showDealBadge: true, showCartArrow: true, customSticker: '', voiceover: 'Nước dùng ngọt thanh tự nhiên không mì chính.' },
-        { label: 'Cảnh 3: Chốt đơn CTA', duration: 2.5, transition: 'fade', themeId: 'studio-dark', hook: 'Săn ngay Voucher 59K ở góc trái!', subtitle: 'Số lượng có hạn mỗi ngày từ 11h00 - 14h00', textStyle: 'editorial-stroke', textAnim: 'pulse', fontSize: 24, textX: 50, textY: 42, showShopCard: true, shopProduct: 'Voucher Combo Bún Bò Đặc Biệt', shopPrice: '59.000đ', dealBadge: 'CHỈ CÒN 12 SUẤT', showDealBadge: true, showCartArrow: true, customSticker: 'BẤM GIỎ HÀNG', voiceover: 'Nhấn vào giỏ hàng góc trái để lưu voucher ngay nhé!' }
-      ]
-    },
-    {
-      id: 'tpl-unbox',
-      name: 'Unboxing + Gắn Giỏ Hàng Shop',
-      desc: 'Mở hộp nhanh + So sánh trước/sau + Deal TikTok Shop',
-      audioId: 'tr-5',
-      scenes: [
-        { label: 'Cảnh 1: Mở hộp gây tò mò', duration: 3, transition: 'cut', themeId: 'studio-dark', hook: 'Món đồ 199K mà khiến dân văn phòng phát sốt?', subtitle: 'Đập hộp kiểm chứng chất lượng thực tế sau 7 ngày', textStyle: 'tiktok-box', textAnim: 'pop', fontSize: 23, textX: 50, textY: 25, showShopCard: true, shopProduct: 'Quạt Mini Tích Điện Sạc Nhanh', shopPrice: '199.000đ', dealBadge: 'FLASH SALE -40%', showDealBadge: true, showCartArrow: false, customSticker: 'UNBOXING', voiceover: 'Nghe đồn em này đang cháy hàng trên TikTok Shop...' },
-        { label: 'Cảnh 2: Test tính năng thật', duration: 3.5, transition: 'slide', themeId: 'cyber-tech', hook: '3 cấp độ gió êm ru, pin dùng 12 tiếng', subtitle: 'Gọn nhẹ bỏ túi mang đi học, đi làm cực tiện', textStyle: 'contrast-pill', textAnim: 'typewriter', fontSize: 22, textX: 50, textY: 34, showShopCard: true, shopProduct: 'Quạt Mini Tích Điện Sạc Nhanh', shopPrice: '199.000đ', dealBadge: 'FREESHIP 0Đ', showDealBadge: true, showCartArrow: true, customSticker: 'TEST THỰC TẾ', voiceover: 'Độ ồn gần như bằng không khi bật mức 1.' },
-        { label: 'Cảnh 3: Chốt đơn Freeship', duration: 2.5, transition: 'zoom', themeId: 'studio-dark', hook: 'Đang có mã Freeship ở giỏ hàng!', subtitle: 'Bảo hành 1 đổi 1 trong 30 ngày - Đặt ngay kẻo hết', textStyle: 'tiktok-box', textAnim: 'pulse', fontSize: 24, textX: 50, textY: 40, showShopCard: true, shopProduct: 'Quạt Mini Tích Điện Sạc Nhanh', shopPrice: '199.000đ', dealBadge: 'CÒN 5 PHÚT', showDealBadge: true, showCartArrow: true, customSticker: 'MUA NGAY', voiceover: 'Link sản phẩm chính hãng mình ghim bên dưới nhé.' }
-      ]
-    },
-    {
-      id: 'tpl-tech',
-      name: 'Top 3 Mẹo Công Nghệ',
-      desc: 'Bố cục đếm 1-2-3 giữ chân người xem xem hết video',
-      audioId: 'tr-2',
-      scenes: [
-        { label: 'Cảnh 1: Vấn đề & Hook', duration: 3, transition: 'cut', themeId: 'cyber-tech', hook: '3 Mẹo Setup Góc Máy 2 Triệu Trông Như 20 Triệu', subtitle: 'Lưu lại ngay trước khi nâng cấp bàn làm việc!', textStyle: 'editorial-stroke', textAnim: 'pop', fontSize: 23, textX: 50, textY: 28, showShopCard: false, shopProduct: 'Đèn Treo Màn Hình Chống Lóa', shopPrice: '389.000đ', dealBadge: 'MẸO HAY #1', showDealBadge: true, showCartArrow: false, customSticker: 'SAVE LẠI NGAY', voiceover: 'Không cần tốn quá nhiều tiền, chỉ cần 3 món sau...' },
-        { label: 'Cảnh 2: Mẹo ánh sáng', duration: 4, transition: 'slide', themeId: 'cyber-tech', hook: 'Mẹo 1: Dùng đèn Lightbar giảm mỏi mắt', subtitle: 'Ánh sáng tập trung bàn phím, không chói màn hình', textStyle: 'tiktok-box', textAnim: 'slide-up', fontSize: 22, textX: 50, textY: 36, showShopCard: true, shopProduct: 'Đèn Treo Màn Hình Chống Lóa', shopPrice: '389.000đ', dealBadge: 'GIẢM 25%', showDealBadge: true, showCartArrow: true, customSticker: 'TIPS #1', voiceover: 'Đèn treo màn hình giúp góc máy có chiều sâu hơn hẳn.' }
-      ]
-    },
-    {
-      id: 'tpl-lookbook',
-      name: 'Lookbook Biến Hình Outfit',
-      desc: 'Chuyển cảnh mượt + Phối đồ Local Brand',
-      audioId: 'tr-4',
-      scenes: [
-        { label: 'Cảnh 1: Trước khi phối', duration: 2.5, transition: 'cut', themeId: 'studio-dark', hook: '1 Chiếc Áo Boxy — Phối 3 Phong Cách Khác Nhau', subtitle: 'Bạn chấm outfit nào 10/10?', textStyle: 'minimal-clean', textAnim: 'fade', fontSize: 24, textX: 50, textY: 28, showShopCard: true, shopProduct: 'Áo Thun Boxy 280GSM Saigon', shopPrice: '249.000đ', dealBadge: 'LOCAL BRAND', showDealBadge: true, showCartArrow: false, customSticker: 'OUTFIT CHECK', voiceover: 'Cùng một chiếc áo phông nhưng đổi quần là ra chất khác.' },
-        { label: 'Cảnh 2: Biến hình Streetwear', duration: 3.5, transition: 'zoom', themeId: 'warm-editorial', hook: 'Look 1: Phố đi bộ cuối tuần cực cháy', subtitle: 'Chất cotton 280GSM đứng form không nhăn', textStyle: 'contrast-pill', textAnim: 'pop', fontSize: 23, textX: 50, textY: 34, showShopCard: true, shopProduct: 'Áo Thun Boxy 280GSM Saigon', shopPrice: '249.000đ', dealBadge: 'TẶNG TẤT', showDealBadge: true, showCartArrow: true, customSticker: 'CHẤT VẢI DÀY', voiceover: 'Form boxy tôn dáng, mặc đi chơi hay đi cà phê đều hợp.' }
-      ]
-    },
-    {
-      id: 'tpl-flashsale',
-      name: 'Flash Sale Khung Giờ Vàng',
-      desc: 'Tạo độ khan hiếm + Đẩy đơn khung 21:30',
-      audioId: 'tr-5',
-      scenes: [
-        { label: 'Cảnh 1: Thông báo Deal', duration: 3, transition: 'cut', themeId: 'matcha-minimal', hook: 'DUY NHẤT TỐI NAY 21:30 — MUA 1 TẶNG 1', subtitle: 'Áp dụng cho toàn bộ đơn đặt qua giỏ hàng video này', textStyle: 'tiktok-box', textAnim: 'pulse', fontSize: 24, textX: 50, textY: 30, showShopCard: true, shopProduct: 'Combo Trà Matcha Uji Nguyên Chất', shopPrice: '179.000đ', dealBadge: 'MUA 1 TẶNG 1', showDealBadge: true, showCartArrow: true, customSticker: 'GIỜ VÀNG 21:30', voiceover: 'Đúng 21h30 tối nay shop tung deal mua 1 tặng 1 nhé cả nhà!' }
-      ]
-    }
-  ];
-
   const HASHTAG_PRESETS = {
-    food: '#reviewanngon #amthucvietnam #ancungtiktok #monngonmoingay #foodtour',
-    fashion: '#thoitrangnamnu #localbrandvietnam #phoidoxinh #outfitcheck #ootdvietnam',
-    tech: '#gocmaytinh #setupbanlamviec #reviewcongnghe #techtips #phukiencongnghe',
-    shop: '#tiktokshop #sansale #hangchinhhang #dealsoc #freeshipxtra'
+    shop: '#tiktokshop #sansale #dealsoc #freeship',
+    trend: '#xuhuong #tiktokvietnam #viral #fyp'
   };
-
-  const HIGH_CONV_HOOKS = [
-    'Đừng lướt qua nếu bạn đang tìm món này với giá hời nhất tuần! 👇',
-    'Sự thật sau 7 ngày trải nghiệm — Có đáng tiền như lời đồn? 🔥',
-    '3 lý do khiến mẫu này bán hơn 5.000 đơn chỉ trong 48 giờ qua ⚡',
-    'Khung giờ vàng tối nay: Lưu ngay mã giảm giá ở giỏ hàng góc trái! 🛒'
-  ];
 
   function createInitialState() {
     const accounts = [
-      { id: 'acc-1', handle: '@vietfoodie.official', name: 'Việt Foodie Review', niche: 'Ẩm thực & Review Quán', group: 'Xây kênh & Booking', followers: 248500, likes: 4200000, er: 6.8, goldenHours: '11:30, 19:30', proxy: 'VN-HN-Fiber01', status: 'connected', autoPublish: true, color: '#ea580c' },
-      { id: 'acc-2', handle: '@streetwear.saigon', name: 'Saigon Streetwear Store', niche: 'Thời trang Local Brand', group: 'TikTok Shop', followers: 112000, likes: 1800000, er: 5.4, goldenHours: '18:00, 21:30', proxy: 'VN-HCM-4G02', status: 'connected', autoPublish: true, color: '#0284c7' },
-      { id: 'acc-3', handle: '@techsetup.vn', name: 'Tech Setup Việt Nam', niche: 'Công nghệ & Góc Máy', group: 'Affiliate', followers: 89400, likes: 950000, er: 7.2, goldenHours: '12:00, 20:00', proxy: 'VN-HCM-Static03', status: 'connected', autoPublish: true, color: '#0891b2' },
-      { id: 'acc-4', handle: '@dailyvlog.linh', name: 'Linh Daily & Travel', niche: 'Lifestyle & Du lịch', group: 'Xây kênh & Booking', followers: 54100, likes: 610000, er: 4.9, goldenHours: '17:30, 20:30', proxy: 'VN-DN-Fiber01', status: 'needs_refresh', autoPublish: false, color: '#16a34a' }
-    ];
-
-    const designs = [
-      { id: 'des-1', title: 'Review Bún Bò Huế Phố Cổ', audioId: 'tr-1', updatedAt: 'Hôm nay, 09:15', thumbnail: '', scenes: JSON.parse(JSON.stringify(VIRAL_TEMPLATES[0].scenes)) },
-      { id: 'des-2', title: 'Unboxing Quạt Mini Văn Phòng', audioId: 'tr-5', updatedAt: 'Hôm nay, 08:40', thumbnail: '', scenes: JSON.parse(JSON.stringify(VIRAL_TEMPLATES[1].scenes)) },
-      { id: 'des-3', title: '3 Mẹo Setup Góc Máy 2 Triệu', audioId: 'tr-2', updatedAt: 'Hôm qua', thumbnail: '', scenes: JSON.parse(JSON.stringify(VIRAL_TEMPLATES[2].scenes)) },
-      { id: 'des-4', title: 'Lookbook Áo Thun Boxy 280GSM', audioId: 'tr-4', updatedAt: 'Hôm qua', thumbnail: '', scenes: JSON.parse(JSON.stringify(VIRAL_TEMPLATES[3].scenes)) }
+      { id: 'acc-1', handle: '@meoown08', name: 'Kênh Chính', niche: 'Tổng hợp & Giải trí', group: 'Xây kênh', followers: 24800, likes: 320000, er: 6.2, goldenHours: '11:30, 20:00', proxy: 'iPhone chính', status: 'connected', autoPublish: true, color: '#e11d48' },
+      { id: 'acc-2', handle: '@shop.dealsoc', name: 'Shop Deal Sốc', niche: 'Bán hàng TikTok Shop', group: 'TikTok Shop', followers: 15200, likes: 185000, er: 5.4, goldenHours: '18:00, 21:30', proxy: 'iPhone phụ', status: 'connected', autoPublish: true, color: '#0284c7' },
+      { id: 'acc-3', handle: '@review.nhanh', name: 'Review Nhanh', niche: 'Affiliate & Đánh giá', group: 'Affiliate', followers: 9400, likes: 92000, er: 7.1, goldenHours: '12:00, 20:00', proxy: 'Máy tính', status: 'needs_refresh', autoPublish: false, color: '#16a34a' }
     ];
 
     const posts = [
-      { id: 'post-1', accountId: 'acc-1', designId: 'des-1', date: formatYMD(THIS_MONDAY), time: '11:30', status: 'published', caption: 'Đừng ăn Bún Bò Huế ở đây nếu bạn sợ NGHIỆN! Tô full topping chỉ 59K #reviewanngon #amthucvietnam', product: 'Voucher Combo Bún Bò Đặc Biệt', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true },
-      { id: 'post-2', accountId: 'acc-2', designId: 'des-4', date: formatYMD(addDays(THIS_MONDAY, 1)), time: '20:00', status: 'scheduled', caption: '1 Chiếc Áo Boxy — Phối 3 Phong Cách Khác Nhau đi phố cuối tuần! #localbrandvietnam #phoidoxinh', product: 'Áo Thun Boxy 280GSM Saigon', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true },
-      { id: 'post-3', accountId: 'acc-3', designId: 'des-3', date: formatYMD(addDays(THIS_MONDAY, 2)), time: '20:15', status: 'scheduled', caption: '3 Mẹo Setup Góc Máy 2 Triệu Trông Như 20 Triệu cho dân văn phòng #gocmaytinh #setupbanlamviec', product: 'Đèn Treo Màn Hình Chống Lóa', privacy: 'Công khai', allowComment: true, allowDuet: false, allowStitch: true },
-      { id: 'post-4', accountId: 'acc-2', designId: 'des-2', date: formatYMD(addDays(THIS_MONDAY, 3)), time: '21:30', status: 'scheduled', caption: 'Flash Sale 21:30 Quạt Mini Tích Điện pin 12 tiếng, săn ngay mã Freeship! #tiktokshop #sansale', product: 'Quạt Mini Tích Điện Sạc Nhanh', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true },
-      { id: 'post-5', accountId: 'acc-4', designId: 'des-1', date: formatYMD(addDays(THIS_MONDAY, 4)), time: '18:00', status: 'draft', caption: 'Cuối tuần đi foodtour Hà Nội cùng Linh nhé mọi người! #ancungtiktok #foodtour', product: '', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true },
-      { id: 'post-6', accountId: 'acc-1', designId: 'des-2', date: formatYMD(addDays(THIS_MONDAY, 5)), time: '11:45', status: 'processing', caption: 'Mùa hè đi ăn quán vỉa hè nhất định phải có em quạt mini này! #reviewanngon #tiktokshop', product: 'Quạt Mini Tích Điện Sạc Nhanh', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true }
+      { id: 'post-1', accountId: 'acc-1', uploadedVideoName: 'review_sanpham_01.mp4 (12.4 MB)', date: formatYMD(THIS_MONDAY), time: '11:30', status: 'published', caption: 'Test video lên xu hướng sáng nay #xuhuong #tiktokvietnam', product: '', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true },
+      { id: 'post-2', accountId: 'acc-2', uploadedVideoName: 'unbox_ao_boxy.mp4 (18.2 MB)', date: formatYMD(addDays(THIS_MONDAY, 1)), time: '20:00', status: 'scheduled', caption: 'Săn deal cuối ngày ở giỏ hàng góc trái! #tiktokshop #sansale', product: 'Áo Thun Boxy Local Brand', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true },
+      { id: 'post-3', accountId: 'acc-3', uploadedVideoName: 'meo_setup_ban.mp4 (9.8 MB)', date: formatYMD(addDays(THIS_MONDAY, 2)), time: '21:30', status: 'scheduled', caption: 'Mẹo nhỏ giúp góc làm việc gọn gàng hơn #xuhuong #fyp', product: 'Đèn Treo Màn Hình', privacy: 'Công khai', allowComment: true, allowDuet: false, allowStitch: true },
+      { id: 'post-4', accountId: 'acc-1', uploadedVideoName: '', date: formatYMD(addDays(THIS_MONDAY, 4)), time: '18:00', status: 'draft', caption: 'Nháp video cuối tuần chưa chọn file #tiktokvietnam', product: '', privacy: 'Công khai', allowComment: true, allowDuet: true, allowStitch: true }
     ];
 
-    return { accounts, designs, posts, activeTab: 'scheduler', schedSubView: 'calendar', globalAccountFilter: 'all', weekOffset: 0 };
+    return { accounts, posts, activeTab: 'scheduler', schedSubView: 'calendar', globalAccountFilter: 'all', weekOffset: 0 };
   }
 
   function loadState() {
@@ -1957,7 +1496,7 @@ input[type="range"] {
     if (raw) {
       try {
         const parsed = JSON.parse(raw);
-        if (parsed && Array.isArray(parsed.accounts) && Array.isArray(parsed.designs) && Array.isArray(parsed.posts)) return parsed;
+        if (parsed && Array.isArray(parsed.accounts) && Array.isArray(parsed.posts)) return parsed;
       } catch (e) {}
     }
     return createInitialState();
@@ -1967,26 +1506,6 @@ input[type="range"] {
   function saveState() {
     safeStorage.set(STORAGE_KEY, JSON.stringify(state));
   }
-
-  const studioRuntime = {
-    activeDesignId: state.designs[0] ? state.designs[0].id : null,
-    activeSceneIdx: 0,
-    inspectorTab: 'templates',
-    isPlaying: false,
-    currentTime: 0,
-    lastFrameTs: 0,
-    showSafeZone: true,
-    loopPlay: true,
-    enableBeat: true,
-    brightness: 100,
-    contrast: 100,
-    vignette: 35,
-    sceneMediaMap: {},
-    dragTarget: null,
-    dragOffset: { x: 0, y: 0 },
-    lastBeatStep: -1,
-    audioCtx: null
-  };
 
   function showToast(message, tone = 'info') {
     const container = document.getElementById('toastContainer');
@@ -2010,69 +1529,26 @@ input[type="range"] {
     return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
-  function getActiveDesign() {
-    let des = state.designs.find(d => d.id === studioRuntime.activeDesignId);
-    if (!des && state.designs.length > 0) {
-      des = state.designs[0];
-      studioRuntime.activeDesignId = des.id;
-    }
-    return des;
-  }
-
-  function getTotalDesignDuration(des) {
-    if (!des || !des.scenes.length) return 1;
-    return des.scenes.reduce((sum, s) => sum + (Number(s.duration) || 3), 0);
-  }
-
-  function getSceneAtTime(des, timeSec) {
-    let acc = 0;
-    for (let i = 0; i < des.scenes.length; i++) {
-      const dur = Number(des.scenes[i].duration) || 3;
-      if (timeSec <= acc + dur || i === des.scenes.length - 1) {
-        return { index: i, scene: des.scenes[i], localTime: Math.max(0, timeSec - acc), duration: dur };
-      }
-      acc += dur;
-    }
-    return { index: 0, scene: des.scenes[0], localTime: 0, duration: 3 };
-  }
-
-  function renderThumbnailDataUrl(des) {
-    const off = document.createElement('canvas');
-    off.width = 180;
-    off.height = 320;
-    const ctx = off.getContext('2d');
-    drawSceneToContext(ctx, off.width, off.height, des, 0, 1.2, false, false);
-    try { return off.toDataURL('image/jpeg', 0.75); } catch (e) { return ''; }
-  }
-
-  state.designs.forEach(d => {
-    if (!d.thumbnail) d.thumbnail = renderThumbnailDataUrl(d);
-  });
-
   function renderGlobalAccountDropdown() {
     const sel = document.getElementById('globalAccountSelect');
     const cur = state.globalAccountFilter;
     sel.innerHTML = `<option value="all">Tất cả tài khoản (${state.accounts.length})</option>` +
-      state.accounts.map(a => `<option value="${a.id}">${a.handle} · ${a.group}</option>`).join('');
+      state.accounts.map(a => `<option value="${a.id}">${escapeHtml(a.handle)} · ${escapeHtml(a.group)}</option>`).join('');
     sel.value = state.accounts.some(a => a.id === cur) ? cur : 'all';
     state.globalAccountFilter = sel.value;
   }
 
   function switchMainTab(tabName) {
+    if (tabName !== 'scheduler' && tabName !== 'accounts') tabName = 'scheduler';
     state.activeTab = tabName;
     saveState();
     document.querySelectorAll('.tab-btn, .mob-tab-btn').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.tab === tabName);
     });
     document.getElementById('viewScheduler').classList.toggle('hidden', tabName !== 'scheduler');
-    document.getElementById('viewStudio').classList.toggle('hidden', tabName !== 'studio');
     document.getElementById('viewAccounts').classList.toggle('hidden', tabName !== 'accounts');
-    document.getElementById('viewAnalytics').classList.toggle('hidden', tabName !== 'analytics');
-
     if (tabName === 'scheduler') renderSchedulerView();
-    if (tabName === 'studio') renderStudioView();
     if (tabName === 'accounts') renderAccountsView();
-    if (tabName === 'analytics') renderAnalyticsView();
   }
 
   // ==================== SCHEDULER ====================
@@ -2083,7 +1559,7 @@ input[type="range"] {
     return state.posts.filter(p => {
       if (accFilter !== 'all' && p.accountId !== accFilter) return false;
       if (statusFilter !== 'all' && p.status !== statusFilter) return false;
-      if (q && !`${p.caption} ${p.product}`.toLowerCase().includes(q)) return false;
+      if (q && !`${p.caption} ${p.product} ${p.uploadedVideoName || ''}`.toLowerCase().includes(q)) return false;
       return true;
     }).sort((a, b) => (`${a.date} ${a.time}`).localeCompare(`${b.date} ${b.time}`));
   }
@@ -2106,18 +1582,16 @@ input[type="range"] {
     document.getElementById('kpiActiveChannels').textContent = `${connectedCount}/${state.accounts.length}`;
     document.getElementById('kpiScheduledCount').textContent = scheduledCount;
     document.getElementById('kpiPublishedCount').textContent = publishedCount;
-    document.getElementById('kpiDesignsCount').textContent = state.designs.length;
+    document.getElementById('kpiTotalPostsCount').textContent = state.posts.length;
 
     document.querySelectorAll('[data-subview]').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.subview === state.schedSubView);
     });
     document.getElementById('schedCalendarWrap').classList.toggle('hidden', state.schedSubView !== 'calendar');
     document.getElementById('schedQueueWrap').classList.toggle('hidden', state.schedSubView !== 'queue');
-    document.getElementById('schedLibraryWrap').classList.toggle('hidden', state.schedSubView !== 'library');
 
     if (state.schedSubView === 'calendar') renderWeeklyCalendar();
     if (state.schedSubView === 'queue') renderQueueTable();
-    if (state.schedSubView === 'library') renderDesignLibrary();
   }
 
   function renderWeeklyCalendar() {
@@ -2151,7 +1625,6 @@ input[type="range"] {
         <div class="cal-day-body">
           ${dayPosts.length === 0 ? `<div class="muted-text" style="text-align:center; padding: 24px 0;">Chưa có bài</div>` : dayPosts.map(p => {
             const acc = state.accounts.find(a => a.id === p.accountId) || { handle: '@unknown', color: '#e11d48' };
-            const des = state.designs.find(x => x.id === p.designId);
             return `
               <div class="cal-post-card">
                 <div class="week-bar">
@@ -2160,11 +1633,11 @@ input[type="range"] {
                 </div>
                 <div style="font-size:12px; font-weight:700; color:${acc.color};">${escapeHtml(acc.handle)}</div>
                 <div class="line-clamp-2" style="font-size:12px;">${escapeHtml(p.caption)}</div>
-                ${p.uploadedVideoName ? `<div class="muted-text">📹 ${escapeHtml(p.uploadedVideoName)}</div>` : (des ? `<div class="muted-text">🎬 ${escapeHtml(des.title)}</div>` : '')}
+                ${p.uploadedVideoName ? `<div class="muted-text">📹 ${escapeHtml(p.uploadedVideoName)}</div>` : `<div class="muted-text">Chưa đính kèm file video</div>`}
                 ${p.product ? `<div class="text-success" style="font-size:12px;">🛒 ${escapeHtml(p.product)}</div>` : ''}
                 <div class="cal-post-actions">
+                  <button type="button" data-action="toggle-pub" data-id="${p.id}" class="btn btn-sm">${p.status === 'published' ? 'Về nháp' : 'Đã đăng'}</button>
                   <button type="button" data-action="edit-post" data-id="${p.id}" class="btn btn-sm">Sửa</button>
-                  <button type="button" data-action="open-studio" data-design="${p.designId}" class="btn btn-sm">Thiết kế</button>
                   <button type="button" data-action="dup-post" data-id="${p.id}" class="btn btn-sm">Nhân bản</button>
                   <button type="button" data-action="del-post" data-id="${p.id}" class="btn btn-sm btn-danger">Xóa</button>
                 </div>
@@ -2186,20 +1659,11 @@ input[type="range"] {
     }
     tbody.innerHTML = posts.map(p => {
       const acc = state.accounts.find(a => a.id === p.accountId) || { handle: '@unknown', niche: '', color: '#e11d48' };
-      const des = state.designs.find(d => d.id === p.designId);
-      const thumb = des && des.thumbnail
-        ? `<img src="${des.thumbnail}" alt="thumb" style="width:36px; height:56px; object-fit:cover; border-radius:6px; border:1px solid var(--border); flex-shrink:0;" />`
-        : `<div style="width:36px; height:56px; border-radius:6px; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; flex-shrink:0;">9:16</div>`;
       return `
         <tr>
-          <td style="max-width:300px;">
-            <div style="display:flex; gap:10px; align-items:flex-start;">
-              ${thumb}
-              <div>
-                <strong>${des ? escapeHtml(des.title) : 'Video tải lên'}</strong>
-                <div class="muted-text line-clamp-2">${escapeHtml(p.caption)}</div>
-              </div>
-            </div>
+          <td style="max-width:320px;">
+            <strong>${p.uploadedVideoName ? `📹 ${escapeHtml(p.uploadedVideoName)}` : 'Chưa đính kèm file video'}</strong>
+            <div class="muted-text line-clamp-2" style="margin-top:4px;">${escapeHtml(p.caption)}</div>
           </td>
           <td>
             <div style="font-weight:700; color:${acc.color};">${escapeHtml(acc.handle)}</div>
@@ -2222,537 +1686,6 @@ input[type="range"] {
         </tr>
       `;
     }).join('');
-  }
-
-  function renderDesignLibrary() {
-    const grid = document.getElementById('designLibraryGrid');
-    grid.innerHTML = state.designs.map(des => {
-      const dur = getTotalDesignDuration(des).toFixed(1);
-      const thumb = des.thumbnail
-        ? `<img src="${des.thumbnail}" alt="${escapeHtml(des.title)}" class="library-thumb" />`
-        : `<div class="library-thumb" style="display:flex; align-items:center; justify-content:center;">9:16 Preview</div>`;
-      return `
-        <div class="card library-card">
-          ${thumb}
-          <div style="flex:1;">
-            <strong style="font-size:13px;">${escapeHtml(des.title)}</strong>
-            <div class="muted-text">${des.scenes.length} phân cảnh · ${dur}s · ${des.updatedAt}</div>
-          </div>
-          <div class="toolbar-group">
-            <button type="button" data-action="open-studio" data-design="${des.id}" class="btn btn-secondary" style="flex:1;">Mở Xưởng sửa</button>
-            <button type="button" data-action="schedule-design" data-design="${des.id}" class="btn btn-primary" style="flex:1;">Lên lịch đăng</button>
-          </div>
-        </div>
-      `;
-    }).join('');
-  }
-
-  // ==================== CANVAS & VIDEO DESIGN STUDIO ====================
-  function ensureSceneMediaLoaded(des, sceneIdx) {
-    const scene = des.scenes[sceneIdx];
-    if (!scene || !scene.mediaUrl) return null;
-    const key = `${des.id}__${sceneIdx}__${scene.mediaUrl}`;
-    if (studioRuntime.sceneMediaMap[key]) return studioRuntime.sceneMediaMap[key];
-
-    if (scene.mediaType === 'video') {
-      const vid = document.createElement('video');
-      vid.src = scene.mediaUrl;
-      vid.muted = true;
-      vid.loop = true;
-      vid.playsInline = true;
-      vid.load();
-      const item = { type: 'video', el: vid, ready: false };
-      vid.addEventListener('loadeddata', () => { item.ready = true; drawStudioCanvas(); });
-      studioRuntime.sceneMediaMap[key] = item;
-      return item;
-    } else {
-      const img = new Image();
-      const item = { type: 'image', el: img, ready: false };
-      img.onload = () => { item.ready = true; drawStudioCanvas(); };
-      img.src = scene.mediaUrl;
-      studioRuntime.sceneMediaMap[key] = item;
-      return item;
-    }
-  }
-
-  function drawRoundRect(ctx, x, y, w, h, r) {
-    const radius = Math.min(r, w / 2, h / 2);
-    ctx.beginPath();
-    ctx.moveTo(x + radius, y);
-    ctx.arcTo(x + w, y, x + w, y + h, radius);
-    ctx.arcTo(x + w, y + h, x, y + h, radius);
-    ctx.arcTo(x, y + h, x, y, radius);
-    ctx.arcTo(x, y, x + w, y, radius);
-    ctx.closePath();
-  }
-
-  function wrapCanvasLines(ctx, text, maxWidth) {
-    const words = (text || '').split(/\s+/).filter(Boolean);
-    const lines = [];
-    let line = '';
-    for (const word of words) {
-      const test = line ? `${line} ${word}` : word;
-      if (ctx.measureText(test).width > maxWidth && line) {
-        lines.push(line);
-        line = word;
-      } else {
-        line = test;
-      }
-    }
-    if (line) lines.push(line);
-    return lines;
-  }
-
-  function getAnimatedHookText(fullText, anim, localTime) {
-    if (anim === 'typewriter') {
-      const chars = Math.max(1, Math.floor(localTime * 28));
-      return fullText.slice(0, chars);
-    }
-    return fullText;
-  }
-
-  function drawSceneToContext(ctx, w, h, des, sceneIdx, localTime, showSafeZone, isPlaying) {
-    const scene = des.scenes[sceneIdx] || des.scenes[0];
-    if (!scene) return;
-    const theme = VIDEO_THEMES.find(t => t.id === scene.themeId) || VIDEO_THEMES[0];
-
-    ctx.save();
-    ctx.clearRect(0, 0, w, h);
-    ctx.filter = `brightness(${studioRuntime.brightness || 100}%) contrast(${studioRuntime.contrast || 100}%)`;
-
-    let scale = 1;
-    let offsetY = 0;
-    let alpha = 1;
-    if (scene.transition === 'fade' && localTime < 0.45) alpha = Math.min(1, localTime / 0.45);
-    else if (scene.transition === 'slide' && localTime < 0.45) offsetY = (1 - localTime / 0.45) * 40;
-    else if (scene.transition === 'zoom') scale = 1 + Math.min(0.08, localTime * 0.025);
-
-    ctx.globalAlpha = alpha;
-    ctx.translate(w / 2, h / 2 + offsetY);
-    ctx.scale(scale, scale);
-    ctx.translate(-w / 2, -h / 2);
-
-    const media = ensureSceneMediaLoaded(des, sceneIdx);
-    if (media && media.ready) {
-      const el = media.el;
-      const mw = media.type === 'video' ? el.videoWidth : el.width;
-      const mh = media.type === 'video' ? el.videoHeight : el.height;
-      if (mw && mh) {
-        const ratio = Math.max(w / mw, h / mh);
-        const dw = mw * ratio;
-        const dh = mh * ratio;
-        if (media.type === 'video' && isPlaying && el.paused) el.play().catch(() => {});
-        else if (media.type === 'video' && !isPlaying && !el.paused) el.pause();
-        ctx.drawImage(el, (w - dw) / 2, (h - dh) / 2, dw, dh);
-      }
-    } else {
-      const grad = ctx.createLinearGradient(0, 0, w, h);
-      grad.addColorStop(0, theme.c1);
-      grad.addColorStop(1, theme.c2);
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, w, h);
-
-      const orbX = w * (0.3 + 0.2 * Math.sin(localTime * 1.4));
-      const orbY = h * (0.35 + 0.15 * Math.cos(localTime * 1.1));
-      const orb = ctx.createRadialGradient(orbX, orbY, 10, orbX, orbY, w * 0.55);
-      orb.addColorStop(0, theme.accent + '44');
-      orb.addColorStop(1, 'transparent');
-      ctx.fillStyle = orb;
-      ctx.fillRect(0, 0, w, h);
-    }
-
-    ctx.filter = 'none';
-    ctx.restore();
-
-    const vig = (studioRuntime.vignette || 35) / 100;
-    if (vig > 0) {
-      const vg = ctx.createRadialGradient(w / 2, h / 2, w * 0.25, w / 2, h / 2, h * 0.65);
-      vg.addColorStop(0, 'rgba(0,0,0,0)');
-      vg.addColorStop(1, `rgba(0,0,0,${vig.toFixed(2)})`);
-      ctx.fillStyle = vg;
-      ctx.fillRect(0, 0, w, h);
-    }
-
-    const k = w / 360;
-
-    if (scene.showDealBadge && scene.dealBadge) {
-      ctx.save();
-      const badgeText = scene.dealBadge.toUpperCase();
-      ctx.font = `700 ${Math.round(12 * k)}px system-ui, sans-serif`;
-      const tw = ctx.measureText(badgeText).width + 20 * k;
-      ctx.fillStyle = '#e11d48';
-      drawRoundRect(ctx, 18 * k, 48 * k, tw, 24 * k, 6 * k);
-      ctx.fill();
-      ctx.fillStyle = '#ffffff';
-      ctx.textAlign = 'left';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(badgeText, 28 * k, 60 * k);
-      ctx.restore();
-    }
-
-    if (scene.customSticker) {
-      ctx.save();
-      ctx.font = `700 ${Math.round(12 * k)}px system-ui, sans-serif`;
-      const sw = ctx.measureText(scene.customSticker).width + 18 * k;
-      const sx = w - sw - 18 * k;
-      ctx.fillStyle = theme.accent;
-      drawRoundRect(ctx, sx, 48 * k, sw, 24 * k, 12 * k);
-      ctx.fill();
-      ctx.fillStyle = '#09090b';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(scene.customSticker, sx + sw / 2, 60 * k);
-      ctx.restore();
-    }
-
-    const hookText = getAnimatedHookText(scene.hook || '', scene.textAnim, localTime);
-    const tx = ((scene.textX ?? 50) / 100) * w;
-    let ty = ((scene.textY ?? 28) / 100) * h;
-
-    let animScale = 1;
-    if (scene.textAnim === 'pop' && localTime < 0.35) animScale = 0.75 + 0.25 * (localTime / 0.35);
-    else if (scene.textAnim === 'pulse') animScale = 1 + 0.03 * Math.sin(localTime * 5);
-    else if (scene.textAnim === 'slide-up' && localTime < 0.4) ty += (1 - localTime / 0.4) * 24 * k;
-
-    if (hookText) {
-      ctx.save();
-      ctx.translate(tx, ty);
-      ctx.scale(animScale, animScale);
-      const fSize = Math.round((scene.fontSize || 24) * k);
-      ctx.font = `800 ${fSize}px system-ui, sans-serif`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-
-      const lines = wrapCanvasLines(ctx, hookText, w * 0.78);
-      const lineH = fSize * 1.28;
-      const startY = -((lines.length - 1) * lineH) / 2;
-
-      lines.forEach((line, idx) => {
-        const ly = startY + idx * lineH;
-        const lw = ctx.measureText(line).width;
-        if (scene.textStyle === 'tiktok-box') {
-          ctx.fillStyle = '#ffffff';
-          drawRoundRect(ctx, -lw / 2 - 10 * k, ly - lineH * 0.46, lw + 20 * k, lineH * 0.92, 8 * k);
-          ctx.fill();
-          ctx.fillStyle = '#09090b';
-          ctx.fillText(line, 0, ly);
-        } else if (scene.textStyle === 'contrast-pill') {
-          ctx.fillStyle = theme.accent;
-          drawRoundRect(ctx, -lw / 2 - 12 * k, ly - lineH * 0.46, lw + 24 * k, lineH * 0.92, 999);
-          ctx.fill();
-          ctx.fillStyle = '#09090b';
-          ctx.fillText(line, 0, ly);
-        } else if (scene.textStyle === 'editorial-stroke') {
-          ctx.lineWidth = 5 * k;
-          ctx.strokeStyle = '#000000';
-          ctx.strokeText(line, 0, ly);
-          ctx.fillStyle = theme.accent;
-          ctx.fillText(line, 0, ly);
-        } else {
-          ctx.shadowColor = 'rgba(0,0,0,0.75)';
-          ctx.shadowBlur = 8 * k;
-          ctx.fillStyle = '#ffffff';
-          ctx.fillText(line, 0, ly);
-        }
-      });
-      ctx.restore();
-    }
-
-    if (scene.subtitle) {
-      ctx.save();
-      const subSize = Math.round(13 * k);
-      ctx.font = `600 ${subSize}px system-ui, sans-serif`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      const subLines = wrapCanvasLines(ctx, scene.subtitle, w * 0.74);
-      const subLineH = subSize * 1.35;
-      const subBaseY = Math.min(h * 0.66, ty + 78 * k);
-      subLines.forEach((sl, idx) => {
-        const sy = subBaseY + idx * subLineH;
-        const slw = ctx.measureText(sl).width;
-        ctx.fillStyle = 'rgba(0,0,0,0.68)';
-        drawRoundRect(ctx, w / 2 - slw / 2 - 8 * k, sy - subLineH * 0.45, slw + 16 * k, subLineH * 0.9, 6 * k);
-        ctx.fill();
-        ctx.fillStyle = '#ffffff';
-        ctx.fillText(sl, w / 2, sy);
-      });
-      ctx.restore();
-    }
-
-    if (scene.showShopCard && scene.shopProduct) {
-      ctx.save();
-      const sx = ((scene.shopX ?? 38) / 100) * w;
-      const sy = ((scene.shopY ?? 74) / 100) * h;
-      const cardW = 196 * k;
-      const cardH = 52 * k;
-      const left = Math.max(12 * k, Math.min(w - cardW - 64 * k, sx - cardW / 2));
-      const top = Math.max(84 * k, Math.min(h - cardH - 90 * k, sy - cardH / 2));
-
-      ctx.fillStyle = 'rgba(255,255,255,0.95)';
-      drawRoundRect(ctx, left, top, cardW, cardH, 10 * k);
-      ctx.fill();
-      ctx.fillStyle = '#f97316';
-      drawRoundRect(ctx, left + 7 * k, top + 7 * k, 38 * k, 38 * k, 7 * k);
-      ctx.fill();
-      ctx.fillStyle = '#ffffff';
-      ctx.font = `700 ${Math.round(12 * k)}px system-ui, sans-serif`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText('SHOP', left + 26 * k, top + 26 * k);
-
-      ctx.textAlign = 'left';
-      ctx.fillStyle = '#0f172a';
-      ctx.font = `700 ${Math.round(12 * k)}px system-ui, sans-serif`;
-      const prodTitle = scene.shopProduct.length > 20 ? scene.shopProduct.slice(0, 19) + '…' : scene.shopProduct;
-      ctx.fillText(prodTitle, left + 52 * k, top + 18 * k);
-      ctx.fillStyle = '#dc2626';
-      ctx.font = `800 ${Math.round(12 * k)}px system-ui, sans-serif`;
-      ctx.fillText(scene.shopPrice || '199.000đ', left + 52 * k, top + 36 * k);
-      ctx.restore();
-    }
-
-    if (scene.showCartArrow) {
-      ctx.save();
-      const bounce = Math.sin(localTime * 6) * 4 * k;
-      ctx.fillStyle = '#facc15';
-      ctx.font = `800 ${Math.round(13 * k)}px system-ui, sans-serif`;
-      ctx.textAlign = 'left';
-      ctx.fillText('↙ Bấm Giỏ hàng góc trái!', 16 * k, h - 102 * k + bounce);
-      ctx.restore();
-    }
-
-    if (showSafeZone) {
-      ctx.save();
-      ctx.strokeStyle = 'rgba(255,255,255,0.28)';
-      ctx.setLineDash([4 * k, 4 * k]);
-      ctx.lineWidth = 1;
-      ctx.strokeRect(12 * k, 40 * k, w - 76 * k, h - 168 * k);
-      ctx.setLineDash([]);
-
-      const rx = w - 34 * k;
-      const icons = [
-        { y: h * 0.48, label: '@', val: '+' },
-        { y: h * 0.57, label: '♥', val: '24.8K' },
-        { y: h * 0.65, label: '💬', val: '842' },
-        { y: h * 0.73, label: '★', val: '3.1K' },
-        { y: h * 0.81, label: '↗', val: '1.2K' }
-      ];
-      icons.forEach((ic, idx) => {
-        ctx.fillStyle = idx === 0 ? 'rgba(255,255,255,0.28)' : 'rgba(0,0,0,0.45)';
-        ctx.beginPath();
-        ctx.arc(rx, ic.y, 16 * k, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillStyle = '#ffffff';
-        ctx.font = `700 ${Math.round(12 * k)}px system-ui, sans-serif`;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(ic.label, rx, ic.y);
-        ctx.font = `600 ${Math.round(10 * k)}px system-ui, sans-serif`;
-        ctx.fillText(ic.val, rx, ic.y + 22 * k);
-      });
-
-      ctx.fillStyle = 'rgba(0,0,0,0.35)';
-      ctx.fillRect(0, h - 84 * k, w, 84 * k);
-      ctx.fillStyle = 'rgba(255,255,255,0.92)';
-      ctx.textAlign = 'left';
-      ctx.font = `700 ${Math.round(12 * k)}px system-ui, sans-serif`;
-      ctx.fillText('@vietfoodie.official · Vùng Caption TikTok', 14 * k, h - 56 * k);
-      ctx.fillStyle = 'rgba(255,255,255,0.75)';
-      ctx.font = `500 ${Math.round(11 * k)}px system-ui, sans-serif`;
-      ctx.fillText('♪ Nhạc nền đang thịnh hành · Vùng không đặt chữ', 14 * k, h - 34 * k);
-      ctx.restore();
-    }
-  }
-
-  function drawStudioCanvas() {
-    const canvas = document.getElementById('studioCanvas');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    const des = getActiveDesign();
-    if (!des) return;
-    const info = getSceneAtTime(des, studioRuntime.currentTime);
-    drawSceneToContext(ctx, canvas.width, canvas.height, des, info.index, info.localTime, studioRuntime.showSafeZone, studioRuntime.isPlaying);
-  }
-
-  function playBeatTick(des, timeSec) {
-    if (!studioRuntime.enableBeat) return;
-    const track = AUDIO_TRACKS.find(t => t.id === des.audioId) || AUDIO_TRACKS[0];
-    const step = Math.floor(timeSec / (60 / track.bpm));
-    if (step === studioRuntime.lastBeatStep) return;
-    studioRuntime.lastBeatStep = step;
-    try {
-      if (!studioRuntime.audioCtx) {
-        const AC = window.AudioContext || window.webkitAudioContext;
-        if (!AC) return;
-        studioRuntime.audioCtx = new AC();
-      }
-      if (studioRuntime.audioCtx.state === 'suspended') studioRuntime.audioCtx.resume();
-      const ctx = studioRuntime.audioCtx;
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = step % 4 === 0 ? 'triangle' : 'sine';
-      osc.frequency.setValueAtTime(step % 4 === 0 ? track.baseHz : track.baseHz * 1.5, ctx.currentTime);
-      gain.gain.setValueAtTime(0.06, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.11);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start();
-      osc.stop(ctx.currentTime + 0.12);
-    } catch (e) {}
-  }
-
-  function studioAnimationLoop(ts) {
-    if (!studioRuntime.isPlaying) return;
-    if (!studioRuntime.lastFrameTs) studioRuntime.lastFrameTs = ts;
-    const dt = (ts - studioRuntime.lastFrameTs) / 1000;
-    studioRuntime.lastFrameTs = ts;
-    const des = getActiveDesign();
-    const total = getTotalDesignDuration(des);
-    studioRuntime.currentTime += dt;
-
-    if (studioRuntime.currentTime >= total) {
-      if (studioRuntime.loopPlay) {
-        studioRuntime.currentTime = 0;
-        studioRuntime.lastBeatStep = -1;
-      } else {
-        studioRuntime.currentTime = total;
-        studioRuntime.isPlaying = false;
-        document.getElementById('btnPlayPause').textContent = '▶ Phát thử';
-      }
-    }
-
-    const info = getSceneAtTime(des, studioRuntime.currentTime);
-    if (info.index !== studioRuntime.activeSceneIdx) {
-      studioRuntime.activeSceneIdx = info.index;
-      renderSceneTimeline();
-      syncInspectorInputs();
-    }
-    playBeatTick(des, studioRuntime.currentTime);
-    updateScrubberUi();
-    drawStudioCanvas();
-    if (studioRuntime.isPlaying) requestAnimationFrame(studioAnimationLoop);
-  }
-
-  function updateScrubberUi() {
-    const des = getActiveDesign();
-    const total = getTotalDesignDuration(des);
-    const scrub = document.getElementById('studioScrubber');
-    scrub.max = total.toFixed(2);
-    scrub.value = studioRuntime.currentTime.toFixed(2);
-    document.getElementById('studioTimeReadout').textContent = `${studioRuntime.currentTime.toFixed(1)}s / ${total.toFixed(1)}s`;
-  }
-
-  function renderStudioView() {
-    const des = getActiveDesign();
-    if (!des) return;
-    if (studioRuntime.activeSceneIdx >= des.scenes.length) studioRuntime.activeSceneIdx = 0;
-    document.getElementById('projectTitleInput').value = des.title;
-    renderSceneTimeline();
-    renderTemplatesGrid();
-    renderThemeSwatches();
-    renderAudioTracks();
-    syncInspectorInputs();
-    switchInspectorTab(studioRuntime.inspectorTab);
-    updateScrubberUi();
-    drawStudioCanvas();
-  }
-
-  function renderSceneTimeline() {
-    const des = getActiveDesign();
-    document.getElementById('sceneCountLabel').textContent = des.scenes.length;
-    document.getElementById('sceneTimelineList').innerHTML = des.scenes.map((sc, idx) => `
-      <div class="scene-pill ${idx === studioRuntime.activeSceneIdx ? 'active' : ''}" data-sceneidx="${idx}">
-        <div class="week-bar">
-          <strong style="font-size:12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHtml(sc.label)}</strong>
-          ${des.scenes.length > 1 ? `<button type="button" data-delscene="${idx}" class="btn btn-sm btn-danger" style="padding:1px 6px;">×</button>` : ''}
-        </div>
-        <div class="muted-text tabular-nums" style="margin-top:4px;">${sc.duration}s · ${sc.transition}</div>
-      </div>
-    `).join('');
-  }
-
-  function renderTemplatesGrid() {
-    document.getElementById('templateGrid').innerHTML = VIRAL_TEMPLATES.map(tpl => `
-      <button type="button" data-applytpl="${tpl.id}" class="template-card">
-        <strong style="font-size:13px;">${escapeHtml(tpl.name)}</strong>
-        <span class="muted-text">${escapeHtml(tpl.desc)}</span>
-        <span class="text-primary" style="font-size:12px; font-weight:600; margin-top:4px;">Áp dụng mẫu (${tpl.scenes.length} cảnh) →</span>
-      </button>
-    `).join('');
-  }
-
-  function renderThemeSwatches() {
-    const des = getActiveDesign();
-    const sc = des.scenes[studioRuntime.activeSceneIdx];
-    document.getElementById('themeSwatchGrid').innerHTML = VIDEO_THEMES.map(th => `
-      <button type="button" data-picktheme="${th.id}" class="swatch-card ${sc && sc.themeId === th.id ? 'active' : ''}">
-        <div class="swatch-preview" style="background:linear-gradient(135deg, ${th.c1}, ${th.c2});"></div>
-        <div style="font-size:12px; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${th.name}</div>
-      </button>
-    `).join('');
-  }
-
-  function renderAudioTracks() {
-    const des = getActiveDesign();
-    document.getElementById('audioTrackList').innerHTML = AUDIO_TRACKS.map(tr => `
-      <button type="button" data-pickaudio="${tr.id}" class="audio-card ${des.audioId === tr.id ? 'active' : ''}">
-        <div style="font-size:12px; font-weight:700;">♪ ${escapeHtml(tr.title)}</div>
-        <div class="muted-text tabular-nums">${tr.bpm} BPM · ${escapeHtml(tr.niche)}</div>
-      </button>
-    `).join('');
-  }
-
-  function switchInspectorTab(tab) {
-    studioRuntime.inspectorTab = tab;
-    document.querySelectorAll('[data-inspector]').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.inspector === tab);
-    });
-    document.getElementById('inspTemplates').classList.toggle('hidden', tab !== 'templates');
-    document.getElementById('inspMedia').classList.toggle('hidden', tab !== 'media');
-    document.getElementById('inspText').classList.toggle('hidden', tab !== 'text');
-    document.getElementById('inspStickers').classList.toggle('hidden', tab !== 'stickers');
-    document.getElementById('inspAudio').classList.toggle('hidden', tab !== 'audio');
-  }
-
-  function syncInspectorInputs() {
-    const des = getActiveDesign();
-    const sc = des.scenes[studioRuntime.activeSceneIdx];
-    if (!sc) return;
-    document.getElementById('sceneLabelInput').value = sc.label || '';
-    document.getElementById('sceneDurationInput').value = sc.duration || 3;
-    document.getElementById('sceneTransitionSelect').value = sc.transition || 'cut';
-    document.getElementById('mediaFileStatus').textContent = sc.mediaName ? `Đang dùng tệp: ${sc.mediaName}` : 'Đang dùng nền đồ họa động theo chủ đề.';
-    document.getElementById('txtHookInput').value = sc.hook || '';
-    document.getElementById('txtSubtitleInput').value = sc.subtitle || '';
-    document.getElementById('selTextStyle').value = sc.textStyle || 'tiktok-box';
-    document.getElementById('selTextAnim').value = sc.textAnim || 'pop';
-    document.getElementById('rngFontSize').value = sc.fontSize || 24;
-    document.getElementById('valFontSize').textContent = sc.fontSize || 24;
-    document.getElementById('rngTextX').value = sc.textX ?? 50;
-    document.getElementById('valTextX').textContent = `${Math.round(sc.textX ?? 50)}%`;
-    document.getElementById('rngTextY').value = sc.textY ?? 28;
-    document.getElementById('valTextY').textContent = `${Math.round(sc.textY ?? 28)}%`;
-    document.getElementById('chkShowShopCard').checked = !!sc.showShopCard;
-    document.getElementById('inpShopProductName').value = sc.shopProduct || '';
-    document.getElementById('inpShopPrice').value = sc.shopPrice || '';
-    document.getElementById('inpDealBadge').value = sc.dealBadge || '';
-    document.getElementById('inpCustomSticker').value = sc.customSticker || '';
-    document.getElementById('chkShowCartArrow').checked = !!sc.showCartArrow;
-    document.getElementById('chkShowDealBadge').checked = !!sc.showDealBadge;
-    document.getElementById('txtVoiceoverScript').value = sc.voiceover || '';
-    renderThemeSwatches();
-  }
-
-  function jumpToSceneStart(idx) {
-    const des = getActiveDesign();
-    let acc = 0;
-    for (let i = 0; i < idx; i++) acc += Number(des.scenes[i].duration) || 3;
-    studioRuntime.activeSceneIdx = idx;
-    studioRuntime.currentTime = acc + 0.05;
-    renderSceneTimeline();
-    syncInspectorInputs();
-    updateScrubberUi();
-    drawStudioCanvas();
   }
 
   // ==================== ACCOUNTS ====================
@@ -2779,13 +1712,16 @@ input[type="range"] {
       const postCount = state.posts.filter(p => p.accountId === acc.id).length;
       const ok = acc.status === 'connected';
       const statusHtml = ok
-        ? `<span class="status-badge badge-connected">Đã kết nối OAuth</span>`
+        ? `<span class="status-badge badge-connected">Đã kết nối</span>`
         : `<span class="status-badge badge-warning">Cần làm mới Token</span>`;
+      const avatarHtml = acc.avatarUrl
+        ? `<img src="${escapeHtml(acc.avatarUrl)}" alt="${escapeHtml(acc.handle)}" style="width:40px; height:40px; border-radius:999px; object-fit:cover; border:1px solid var(--border); flex-shrink:0;" />`
+        : `<div class="avatar-circle" style="background:${acc.color};">${acc.handle.slice(1, 3).toUpperCase()}</div>`;
       return `
         <div class="card account-card">
           <div class="account-head">
             <div style="display:flex; align-items:center; gap:12px; min-width:0;">
-              <div class="avatar-circle" style="background:${acc.color};">${acc.handle.slice(1, 3).toUpperCase()}</div>
+              ${avatarHtml}
               <div>
                 <strong style="font-size:14px;">${escapeHtml(acc.handle)}</strong>
                 <div class="muted-text">${escapeHtml(acc.name)} · ${escapeHtml(acc.niche)}</div>
@@ -2794,136 +1730,56 @@ input[type="range"] {
             ${statusHtml}
           </div>
           <div class="account-metrics">
-            <div><div class="muted-text">Followers</div><strong class="tabular-nums">${formatCompactNum(acc.followers)}</strong></div>
-            <div><div class="muted-text">Lượt thích</div><strong class="tabular-nums">${formatCompactNum(acc.likes)}</strong></div>
-            <div><div class="muted-text">Tỷ lệ ER</div><strong class="tabular-nums text-success">${acc.er}%</strong></div>
+            <div><div class="muted-text">Followers</div><strong class="tabular-nums">${formatCompactNum(acc.followers || 0)}</strong></div>
+            <div><div class="muted-text">Lượt thích</div><strong class="tabular-nums">${formatCompactNum(acc.likes || 0)}</strong></div>
+            <div><div class="muted-text">Bài trong lịch</div><strong class="tabular-nums">${postCount}</strong></div>
           </div>
           <div class="week-bar muted-text">
             <span>Nhóm: <strong style="color:var(--foreground);">${escapeHtml(acc.group)}</strong></span>
-            <span>Giờ vàng: <strong class="tabular-nums" style="color:var(--foreground);">${escapeHtml(acc.goldenHours)}</strong></span>
-            <span>Bài lịch: <strong class="tabular-nums" style="color:var(--foreground);">${postCount}</strong></span>
+            <span>Giờ hay đăng: <strong class="tabular-nums" style="color:var(--foreground);">${escapeHtml(acc.goldenHours)}</strong></span>
           </div>
           <div class="toolbar-group" style="padding-top:10px; border-top:1px solid var(--card-border);">
-            <button type="button" data-accaction="schedule" data-id="${acc.id}" class="btn btn-primary">Lên lịch cho kênh</button>
-            <button type="button" data-accaction="design" data-id="${acc.id}" class="btn btn-secondary">Thiết kế video</button>
+            <button type="button" data-accaction="schedule" data-id="${acc.id}" class="btn btn-primary">+ Lên lịch</button>
+            ${acc.accessToken ? `<button type="button" data-accaction="sync" data-id="${acc.id}" class="btn btn-secondary">🔄 Đồng bộ</button>` : ''}
             ${!ok ? `<button type="button" data-accaction="refresh" data-id="${acc.id}" class="btn">Làm mới Token</button>` : ''}
             <button type="button" data-accaction="edit" data-id="${acc.id}" class="btn">Sửa</button>
-            <button type="button" data-accaction="delete" data-id="${acc.id}" class="btn btn-danger" style="margin-left:auto;">Ngắt kết nối</button>
+            <button type="button" data-accaction="delete" data-id="${acc.id}" class="btn btn-danger" style="margin-left:auto;">Xóa</button>
           </div>
         </div>
       `;
     }).join('');
   }
 
-  // ==================== ANALYTICS ====================
-  function renderAnalyticsView() {
-    const totalFol = state.accounts.reduce((s, a) => s + Number(a.followers || 0), 0);
-    const totalLikes = state.accounts.reduce((s, a) => s + Number(a.likes || 0), 0);
-    const avgEr = state.accounts.length ? (state.accounts.reduce((s, a) => s + Number(a.er || 0), 0) / state.accounts.length).toFixed(1) : '0.0';
-    document.getElementById('anaTotalFollowers').textContent = formatCompactNum(totalFol);
-    document.getElementById('anaTotalLikes').textContent = formatCompactNum(totalLikes);
-    document.getElementById('anaAvgEr').textContent = `${avgEr}%`;
-
-    drawAnalyticsBarChart();
-    renderHeatmap();
-
-    document.getElementById('analyticsTableBody').innerHTML = state.accounts.map(acc => {
-      const count = state.posts.filter(p => p.accountId === acc.id).length;
-      return `
-        <tr>
-          <td style="font-weight:700; color:${acc.color};">${escapeHtml(acc.handle)}</td>
-          <td>${escapeHtml(acc.group)}</td>
-          <td class="tabular-nums">${formatCompactNum(acc.followers)}</td>
-          <td class="tabular-nums text-success" style="font-weight:700;">${acc.er}%</td>
-          <td class="tabular-nums">${escapeHtml(acc.goldenHours)}</td>
-          <td class="tabular-nums">${count} bài</td>
-        </tr>
-      `;
-    }).join('');
-  }
-
-  function drawAnalyticsBarChart() {
-    const canvas = document.getElementById('analyticsBarCanvas');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    const tk = readThemeTokens();
-    const w = canvas.width;
-    const h = canvas.height;
-    ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = tk.card;
-    ctx.fillRect(0, 0, w, h);
-
-    const accounts = state.accounts.slice(0, 6);
-    if (!accounts.length) return;
-    const maxVal = Math.max(...accounts.map(a => a.followers), 1000);
-    const padL = 44, padR = 16, padT = 20, padB = 46;
-    const plotW = w - padL - padR;
-    const plotH = h - padT - padB;
-
-    ctx.strokeStyle = tk.border;
-    ctx.lineWidth = 1;
-    for (let i = 0; i <= 4; i++) {
-      const y = padT + (plotH * i) / 4;
-      ctx.beginPath();
-      ctx.moveTo(padL, y);
-      ctx.lineTo(w - padR, y);
-      ctx.stroke();
-      ctx.fillStyle = tk.muted;
-      ctx.font = '12px system-ui, sans-serif';
-      ctx.textAlign = 'right';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(formatCompactNum(Math.round((maxVal * (4 - i)) / 4)), padL - 6, y);
-    }
-
-    const barSlot = plotW / accounts.length;
-    const barW = Math.min(48, barSlot * 0.55);
-    const palette = [tk.chart1, tk.chart2, tk.chart3, tk.chart4, tk.primary, tk.success];
-    accounts.forEach((acc, idx) => {
-      const bh = Math.max(6, (acc.followers / maxVal) * plotH);
-      const bx = padL + idx * barSlot + (barSlot - barW) / 2;
-      const by = padT + plotH - bh;
-      ctx.fillStyle = palette[idx % palette.length];
-      drawRoundRect(ctx, bx, by, barW, bh, 5);
-      ctx.fill();
-      ctx.fillStyle = tk.foreground;
-      ctx.font = '600 12px system-ui, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(acc.handle.replace('@', '').slice(0, 9), bx + barW / 2, h - 18);
-    });
-  }
-
-  function renderHeatmap() {
-    const days = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
-    const hours = ['09:00', '11:30', '15:00', '18:00', '20:00', '21:30'];
-    const scores = [
-      [2, 4, 2, 3, 5, 4],
-      [2, 4, 2, 4, 5, 5],
-      [1, 3, 2, 4, 5, 4],
-      [2, 4, 3, 4, 5, 5],
-      [2, 3, 3, 5, 5, 5],
-      [3, 5, 4, 4, 5, 5],
-      [3, 5, 4, 5, 5, 4]
-    ];
-    const startDay = addDays(THIS_MONDAY, state.weekOffset * 7);
-    let html = `<table class="heatmap-table"><thead><tr><th style="text-align:left;">Giờ</th>${days.map(d => `<th>${d}</th>`).join('')}</tr></thead><tbody>`;
-    hours.forEach((hr, hIdx) => {
-      html += `<tr><td class="tabular-nums" style="text-align:left; font-family:monospace;">${hr}</td>`;
-      days.forEach((d, dIdx) => {
-        const lv = scores[dIdx][hIdx];
-        const ymd = formatYMD(addDays(startDay, dIdx));
-        const txt = lv === 5 ? 'Rất cao' : lv === 4 ? 'Cao' : lv === 3 ? 'Khá' : 'TB';
-        html += `<td><button type="button" data-hmdate="${ymd}" data-hmtime="${hr}" class="heatmap-cell hm-${lv}">${txt}</button></td>`;
-      });
-      html += `</tr>`;
-    });
-    html += `</tbody></table>`;
-    document.getElementById('heatmapContainer').innerHTML = html;
-  }
-
   // ==================== MODALS ====================
-  function openSchedulerModal({ postId = null, presetAccountIds = null, presetDesignId = null, presetDate = null, presetTime = null } = {}) {
+  let pendingUploadedVideo = null;
+  function resetSchedVideoUi(existingName = '') {
+    const infoEl = document.getElementById('schedVideoFileInfo');
+    const clearBtn = document.getElementById('btnClearSchedVideo');
+    const previewWrap = document.getElementById('schedVideoPreviewWrap');
+    const previewEl = document.getElementById('schedVideoPreview');
+    const fileInp = document.getElementById('inpSchedVideoFile');
+    if (fileInp) fileInp.value = '';
+    if (existingName) {
+      infoEl.textContent = `Video đính kèm: ${existingName}`;
+      clearBtn.classList.remove('hidden');
+      if (pendingUploadedVideo && pendingUploadedVideo.url) {
+        previewEl.src = pendingUploadedVideo.url;
+        previewWrap.classList.remove('hidden');
+      } else {
+        previewWrap.classList.add('hidden');
+      }
+    } else {
+      pendingUploadedVideo = null;
+      infoEl.textContent = 'Chưa chọn file video từ máy.';
+      clearBtn.classList.add('hidden');
+      previewWrap.classList.add('hidden');
+      previewEl.removeAttribute('src');
+    }
+  }
+
+  function openSchedulerModal({ postId = null, presetAccountIds = null, presetDate = null, presetTime = null } = {}) {
     const existing = postId ? state.posts.find(p => p.id === postId) : null;
-    document.getElementById('modalSchedTitle').textContent = existing ? 'Chỉnh sửa lịch đăng bài' : 'Lên lịch đăng Video TikTok Đa Kênh';
+    document.getElementById('modalSchedTitle').textContent = existing ? 'Chỉnh sửa lịch đăng bài' : 'Lên lịch đăng Video TikTok';
     document.getElementById('editPostId').value = existing ? existing.id : '';
 
     const chosenIds = existing
@@ -2943,19 +1799,11 @@ input[type="range"] {
     document.getElementById('chkStaggerPosts').disabled = !!existing;
     document.getElementById('staggerIntervalWrap').classList.toggle('hidden', !!existing || !document.getElementById('chkStaggerPosts').checked);
 
-    const selDes = document.getElementById('selAttachDesign');
-    selDes.innerHTML = state.designs.map(d => `<option value="${d.id}">${escapeHtml(d.title)} (${getTotalDesignDuration(d).toFixed(1)}s)</option>`).join('');
-    selDes.value = existing ? existing.designId : (presetDesignId || state.designs[0]?.id || '');
-
+    resetSchedVideoUi(existing ? (existing.uploadedVideoName || '') : '');
     document.getElementById('inpSchedDate').value = existing ? existing.date : (presetDate || formatYMD(TODAY));
     document.getElementById('inpSchedTime').value = existing ? existing.time : (presetTime || '20:00');
-
-    const attachDes = state.designs.find(d => d.id === selDes.value);
-    const defaultCaption = attachDes && attachDes.scenes[0]
-      ? `${attachDes.scenes[0].hook} ${attachDes.scenes[0].subtitle} #tiktokvietnam #xuhuong`
-      : '';
-    document.getElementById('txtSchedCaption').value = existing ? existing.caption : defaultCaption;
-    document.getElementById('inpSchedProduct').value = existing ? (existing.product || '') : (attachDes?.scenes.find(s => s.showShopCard)?.shopProduct || '');
+    document.getElementById('txtSchedCaption').value = existing ? existing.caption : '';
+    document.getElementById('inpSchedProduct').value = existing ? (existing.product || '') : '';
     document.getElementById('selSchedPrivacy').value = existing ? existing.privacy : 'Công khai';
     document.getElementById('selSchedStatus').value = existing ? existing.status : 'scheduled';
     document.getElementById('chkAllowComment').checked = existing ? !!existing.allowComment : true;
@@ -2978,7 +1826,7 @@ input[type="range"] {
     document.getElementById('inpAccNiche').value = existing ? existing.niche : '';
     document.getElementById('selAccGroup').value = existing ? existing.group : 'TikTok Shop';
     document.getElementById('inpAccGolden').value = existing ? existing.goldenHours : '11:30, 20:00';
-    document.getElementById('inpAccProxy').value = existing ? existing.proxy : 'VN-HCM-Static01';
+    document.getElementById('inpAccProxy').value = existing ? existing.proxy : 'iPhone chính';
     document.getElementById('chkAccAutoPub').checked = existing ? !!existing.autoPublish : true;
     document.getElementById('modalAccount').classList.add('open');
   }
@@ -3000,22 +1848,18 @@ input[type="range"] {
     if (state.activeTab === 'scheduler') renderSchedulerView();
   });
 
-  document.querySelectorAll('.tab-btn').forEach(btn => {
+  document.querySelectorAll('.tab-btn, .mob-tab-btn').forEach(btn => {
     btn.addEventListener('click', () => switchMainTab(btn.dataset.tab));
   });
 
-  document.getElementById('btnQuickDesign').addEventListener('click', () => switchMainTab('studio'));
   document.getElementById('btnQuickSchedule').addEventListener('click', () => openSchedulerModal());
   document.getElementById('btnResetDemo').addEventListener('click', () => {
     safeStorage.remove(STORAGE_KEY);
     state = createInitialState();
-    state.designs.forEach(d => { d.thumbnail = renderThumbnailDataUrl(d); });
     saveState();
-    studioRuntime.activeDesignId = state.designs[0].id;
-    studioRuntime.activeSceneIdx = 0;
     renderGlobalAccountDropdown();
     switchMainTab(state.activeTab);
-    showToast('Đã khôi phục toàn bộ dữ liệu mẫu ban đầu.', 'success');
+    showToast('Đã khôi phục dữ liệu mẫu ban đầu.', 'success');
   });
 
   document.querySelectorAll('[data-subview]').forEach(btn => {
@@ -3030,7 +1874,6 @@ input[type="range"] {
   document.getElementById('schedSearchInput').addEventListener('input', renderSchedulerView);
   document.getElementById('btnPrevWeek').addEventListener('click', () => { state.weekOffset--; renderWeeklyCalendar(); });
   document.getElementById('btnNextWeek').addEventListener('click', () => { state.weekOffset++; renderWeeklyCalendar(); });
-  document.getElementById('btnNewDesignFromLib').addEventListener('click', () => switchMainTab('studio'));
 
   document.getElementById('viewScheduler').addEventListener('click', (e) => {
     const addBtn = e.target.closest('.cal-add-btn');
@@ -3045,13 +1888,6 @@ input[type="range"] {
 
     if (action === 'edit-post') {
       openSchedulerModal({ postId: id });
-    } else if (action === 'open-studio') {
-      if (btn.dataset.design) studioRuntime.activeDesignId = btn.dataset.design;
-      studioRuntime.activeSceneIdx = 0;
-      studioRuntime.currentTime = 0;
-      switchMainTab('studio');
-    } else if (action === 'schedule-design') {
-      openSchedulerModal({ presetDesignId: btn.dataset.design });
     } else if (action === 'dup-post') {
       const orig = state.posts.find(p => p.id === id);
       if (orig) {
@@ -3066,7 +1902,7 @@ input[type="range"] {
         post.status = post.status === 'published' ? 'draft' : 'published';
         saveState();
         renderSchedulerView();
-        showToast(post.status === 'published' ? 'Đã đánh dấu Xuất bản.' : 'Đã chuyển về Bản nháp.', 'info');
+        showToast(post.status === 'published' ? 'Đã đánh dấu Đã đăng.' : 'Đã chuyển về Bản nháp.', 'info');
       }
     } else if (action === 'del-post') {
       state.posts = state.posts.filter(p => p.id !== id);
@@ -3074,356 +1910,6 @@ input[type="range"] {
       renderSchedulerView();
       showToast('Đã xóa bài khỏi lịch.', 'warning');
     }
-  });
-
-  // Canvas Dragging
-  const studioCanvas = document.getElementById('studioCanvas');
-  function getCanvasNormCoords(evt) {
-    const rect = studioCanvas.getBoundingClientRect();
-    return {
-      x: Math.max(12, Math.min(88, ((evt.clientX - rect.left) / rect.width) * 100)),
-      y: Math.max(12, Math.min(85, ((evt.clientY - rect.top) / rect.height) * 100))
-    };
-  }
-
-  studioCanvas.addEventListener('pointerdown', (e) => {
-    const des = getActiveDesign();
-    const sc = des?.scenes[studioRuntime.activeSceneIdx];
-    if (!sc) return;
-    const pt = getCanvasNormCoords(e);
-    const tx = sc.textX ?? 50;
-    const ty = sc.textY ?? 28;
-    const sx = sc.shopX ?? 38;
-    const sy = sc.shopY ?? 74;
-    const distShop = sc.showShopCard ? Math.hypot(pt.x - sx, pt.y - sy) : 999;
-    const distText = Math.hypot(pt.x - tx, pt.y - ty);
-    if (distShop < 18 && distShop < distText) {
-      studioRuntime.dragTarget = 'shop';
-      studioRuntime.dragOffset = { x: sx - pt.x, y: sy - pt.y };
-    } else {
-      studioRuntime.dragTarget = 'text';
-      studioRuntime.dragOffset = { x: tx - pt.x, y: ty - pt.y };
-    }
-    studioCanvas.setPointerCapture(e.pointerId);
-  });
-
-  studioCanvas.addEventListener('pointermove', (e) => {
-    if (!studioRuntime.dragTarget) return;
-    const des = getActiveDesign();
-    const sc = des?.scenes[studioRuntime.activeSceneIdx];
-    if (!sc) return;
-    const pt = getCanvasNormCoords(e);
-    if (studioRuntime.dragTarget === 'shop') {
-      sc.shopX = Math.max(20, Math.min(72, pt.x + studioRuntime.dragOffset.x));
-      sc.shopY = Math.max(20, Math.min(82, pt.y + studioRuntime.dragOffset.y));
-    } else {
-      sc.textX = Math.max(15, Math.min(85, pt.x + studioRuntime.dragOffset.x));
-      sc.textY = Math.max(12, Math.min(78, pt.y + studioRuntime.dragOffset.y));
-      document.getElementById('rngTextX').value = Math.round(sc.textX);
-      document.getElementById('valTextX').textContent = `${Math.round(sc.textX)}%`;
-      document.getElementById('rngTextY').value = Math.round(sc.textY);
-      document.getElementById('valTextY').textContent = `${Math.round(sc.textY)}%`;
-    }
-    drawStudioCanvas();
-  });
-
-  studioCanvas.addEventListener('pointerup', () => {
-    if (studioRuntime.dragTarget) {
-      studioRuntime.dragTarget = null;
-      saveState();
-    }
-  });
-
-  document.getElementById('chkSafeZone').addEventListener('change', (e) => { studioRuntime.showSafeZone = e.target.checked; drawStudioCanvas(); });
-  document.getElementById('chkLoopPlay').addEventListener('change', (e) => { studioRuntime.loopPlay = e.target.checked; });
-  document.getElementById('chkEnableBeat').addEventListener('change', (e) => { studioRuntime.enableBeat = e.target.checked; });
-
-  document.getElementById('btnPlayPause').addEventListener('click', () => {
-    studioRuntime.isPlaying = !studioRuntime.isPlaying;
-    document.getElementById('btnPlayPause').textContent = studioRuntime.isPlaying ? '❚❚ Tạm dừng' : '▶ Phát thử';
-    if (studioRuntime.isPlaying) {
-      const des = getActiveDesign();
-      if (studioRuntime.currentTime >= getTotalDesignDuration(des)) studioRuntime.currentTime = 0;
-      studioRuntime.lastFrameTs = 0;
-      studioRuntime.lastBeatStep = -1;
-      requestAnimationFrame(studioAnimationLoop);
-    } else {
-      drawStudioCanvas();
-    }
-  });
-
-  document.getElementById('btnRestartPreview').addEventListener('click', () => {
-    studioRuntime.currentTime = 0;
-    studioRuntime.activeSceneIdx = 0;
-    studioRuntime.lastBeatStep = -1;
-    renderSceneTimeline();
-    syncInspectorInputs();
-    updateScrubberUi();
-    drawStudioCanvas();
-  });
-
-  document.getElementById('studioScrubber').addEventListener('input', (e) => {
-    studioRuntime.currentTime = parseFloat(e.target.value) || 0;
-    const des = getActiveDesign();
-    const info = getSceneAtTime(des, studioRuntime.currentTime);
-    if (info.index !== studioRuntime.activeSceneIdx) {
-      studioRuntime.activeSceneIdx = info.index;
-      renderSceneTimeline();
-      syncInspectorInputs();
-    }
-    updateScrubberUi();
-    drawStudioCanvas();
-  });
-
-  document.getElementById('sceneTimelineList').addEventListener('click', (e) => {
-    const delBtn = e.target.closest('[data-delscene]');
-    const des = getActiveDesign();
-    if (delBtn) {
-      e.stopPropagation();
-      const idx = Number(delBtn.dataset.delscene);
-      if (des.scenes.length > 1) {
-        des.scenes.splice(idx, 1);
-        studioRuntime.activeSceneIdx = Math.max(0, Math.min(studioRuntime.activeSceneIdx, des.scenes.length - 1));
-        saveState();
-        jumpToSceneStart(studioRuntime.activeSceneIdx);
-        updateScrubberUi();
-      }
-      return;
-    }
-    const card = e.target.closest('[data-sceneidx]');
-    if (card) jumpToSceneStart(Number(card.dataset.sceneidx));
-  });
-
-  document.getElementById('btnAddScene').addEventListener('click', () => {
-    const des = getActiveDesign();
-    des.scenes.push({
-      label: `Cảnh ${des.scenes.length + 1}: Nội dung mới`,
-      duration: 3, transition: 'slide', themeId: 'studio-dark',
-      hook: 'Điểm nhấn quan trọng bạn cần biết!', subtitle: 'Thêm chi tiết mô tả hoặc ưu đãi tại đây',
-      textStyle: 'tiktok-box', textAnim: 'pop', fontSize: 23, textX: 50, textY: 32,
-      showShopCard: false, shopProduct: 'Sản phẩm nổi bật', shopPrice: '199.000đ',
-      dealBadge: 'HOT DEAL', showDealBadge: false, showCartArrow: false, customSticker: '', voiceover: ''
-    });
-    saveState();
-    jumpToSceneStart(des.scenes.length - 1);
-    showToast('Đã thêm phân cảnh mới vào Timeline.', 'success');
-  });
-
-  document.getElementById('btnDupScene').addEventListener('click', () => {
-    const des = getActiveDesign();
-    const cur = des.scenes[studioRuntime.activeSceneIdx];
-    if (!cur) return;
-    const clone = JSON.parse(JSON.stringify(cur));
-    clone.label = `${cur.label} (Bản sao)`;
-    des.scenes.splice(studioRuntime.activeSceneIdx + 1, 0, clone);
-    saveState();
-    jumpToSceneStart(studioRuntime.activeSceneIdx + 1);
-    showToast('Đã nhân bản phân cảnh.', 'info');
-  });
-
-  document.querySelectorAll('[data-inspector]').forEach(btn => {
-    btn.addEventListener('click', () => switchInspectorTab(btn.dataset.inspector));
-  });
-
-  document.getElementById('templateGrid').addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-applytpl]');
-    if (!btn) return;
-    const tpl = VIRAL_TEMPLATES.find(t => t.id === btn.dataset.applytpl);
-    if (!tpl) return;
-    const des = getActiveDesign();
-    des.title = tpl.name;
-    des.audioId = tpl.audioId;
-    des.scenes = JSON.parse(JSON.stringify(tpl.scenes));
-    des.thumbnail = renderThumbnailDataUrl(des);
-    saveState();
-    studioRuntime.activeSceneIdx = 0;
-    studioRuntime.currentTime = 0;
-    renderStudioView();
-    showToast(`Đã áp dụng mẫu "${tpl.name}".`, 'success');
-  });
-
-  document.getElementById('themeSwatchGrid').addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-picktheme]');
-    if (!btn) return;
-    const des = getActiveDesign();
-    des.scenes[studioRuntime.activeSceneIdx].themeId = btn.dataset.picktheme;
-    saveState();
-    renderThemeSwatches();
-    drawStudioCanvas();
-  });
-
-  document.getElementById('audioTrackList').addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-pickaudio]');
-    if (!btn) return;
-    getActiveDesign().audioId = btn.dataset.pickaudio;
-    saveState();
-    renderAudioTracks();
-    showToast('Đã chọn nhạc nền mới cho video.', 'info');
-  });
-
-  document.getElementById('mediaFileInput').addEventListener('change', (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-    const des = getActiveDesign();
-    const sc = des.scenes[studioRuntime.activeSceneIdx];
-    sc.mediaUrl = URL.createObjectURL(file);
-    sc.mediaType = file.type.startsWith('video/') ? 'video' : 'image';
-    sc.mediaName = file.name;
-    ensureSceneMediaLoaded(des, studioRuntime.activeSceneIdx);
-    syncInspectorInputs();
-    drawStudioCanvas();
-    showToast(`Đã tải lên ${file.name} vào cảnh hiện tại.`, 'success');
-  });
-
-  document.getElementById('btnClearSceneMedia').addEventListener('click', () => {
-    const sc = getActiveDesign().scenes[studioRuntime.activeSceneIdx];
-    delete sc.mediaUrl;
-    delete sc.mediaType;
-    delete sc.mediaName;
-    syncInspectorInputs();
-    drawStudioCanvas();
-  });
-
-  function bindSceneInput(elId, evtName, handler) {
-    document.getElementById(elId).addEventListener(evtName, (e) => {
-      const des = getActiveDesign();
-      const sc = des?.scenes[studioRuntime.activeSceneIdx];
-      if (!sc) return;
-      handler(sc, e.target, des);
-      saveState();
-      drawStudioCanvas();
-    });
-  }
-
-  document.getElementById('projectTitleInput').addEventListener('input', (e) => {
-    const des = getActiveDesign();
-    if (des) { des.title = e.target.value; saveState(); }
-  });
-
-  bindSceneInput('sceneLabelInput', 'input', (sc, el) => { sc.label = el.value; renderSceneTimeline(); });
-  bindSceneInput('sceneDurationInput', 'change', (sc, el) => { sc.duration = Math.max(1, Math.min(30, parseFloat(el.value) || 3)); renderSceneTimeline(); updateScrubberUi(); });
-  bindSceneInput('sceneTransitionSelect', 'change', (sc, el) => { sc.transition = el.value; renderSceneTimeline(); });
-  bindSceneInput('txtHookInput', 'input', (sc, el) => { sc.hook = el.value; });
-  bindSceneInput('txtSubtitleInput', 'input', (sc, el) => { sc.subtitle = el.value; });
-  bindSceneInput('selTextStyle', 'change', (sc, el) => { sc.textStyle = el.value; });
-  bindSceneInput('selTextAnim', 'change', (sc, el) => { sc.textAnim = el.value; });
-  bindSceneInput('rngFontSize', 'input', (sc, el) => { sc.fontSize = Number(el.value); document.getElementById('valFontSize').textContent = el.value; });
-  bindSceneInput('rngTextX', 'input', (sc, el) => { sc.textX = Number(el.value); document.getElementById('valTextX').textContent = `${el.value}%`; });
-  bindSceneInput('rngTextY', 'input', (sc, el) => { sc.textY = Number(el.value); document.getElementById('valTextY').textContent = `${el.value}%`; });
-
-  document.querySelectorAll('.quick-align-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const sc = getActiveDesign()?.scenes[studioRuntime.activeSceneIdx];
-      if (!sc) return;
-      sc.textX = 50;
-      sc.textY = btn.dataset.align === 'top' ? 20 : btn.dataset.align === 'center' ? 44 : 60;
-      saveState();
-      syncInspectorInputs();
-      drawStudioCanvas();
-    });
-  });
-
-  bindSceneInput('chkShowShopCard', 'change', (sc, el) => { sc.showShopCard = el.checked; });
-  bindSceneInput('inpShopProductName', 'input', (sc, el) => { sc.shopProduct = el.value; });
-  bindSceneInput('inpShopPrice', 'input', (sc, el) => { sc.shopPrice = el.value; });
-  bindSceneInput('inpDealBadge', 'input', (sc, el) => { sc.dealBadge = el.value; });
-  bindSceneInput('inpCustomSticker', 'input', (sc, el) => { sc.customSticker = el.value; });
-  bindSceneInput('chkShowCartArrow', 'change', (sc, el) => { sc.showCartArrow = el.checked; });
-  bindSceneInput('chkShowDealBadge', 'change', (sc, el) => { sc.showDealBadge = el.checked; });
-  bindSceneInput('txtVoiceoverScript', 'input', (sc, el) => { sc.voiceover = el.value; });
-
-  document.getElementById('rngBrightness').addEventListener('input', (e) => { studioRuntime.brightness = Number(e.target.value); document.getElementById('valBrightness').textContent = `${e.target.value}%`; drawStudioCanvas(); });
-  document.getElementById('rngContrast').addEventListener('input', (e) => { studioRuntime.contrast = Number(e.target.value); document.getElementById('valContrast').textContent = `${e.target.value}%`; drawStudioCanvas(); });
-  document.getElementById('rngVignette').addEventListener('input', (e) => { studioRuntime.vignette = Number(e.target.value); document.getElementById('valVignette').textContent = `${e.target.value}%`; drawStudioCanvas(); });
-
-  document.getElementById('btnSaveDesign').addEventListener('click', () => {
-    const des = getActiveDesign();
-    if (!des) return;
-    des.updatedAt = 'Vừa xong';
-    des.thumbnail = renderThumbnailDataUrl(des);
-    saveState();
-    showToast(`Đã lưu thiết kế "${des.title}" vào Thư viện.`, 'success');
-  });
-
-  document.getElementById('btnExportPng').addEventListener('click', () => {
-    const des = getActiveDesign();
-    if (!des) return;
-    const off = document.createElement('canvas');
-    off.width = 720;
-    off.height = 1280;
-    const ctx = off.getContext('2d');
-    const info = getSceneAtTime(des, studioRuntime.currentTime);
-    drawSceneToContext(ctx, off.width, off.height, des, info.index, info.localTime, false, false);
-    const link = document.createElement('a');
-    link.download = `${(des.title || 'tiktok-poster').replace(/\s+/g, '-').toLowerCase()}.png`;
-    link.href = off.toDataURL('image/png');
-    link.click();
-    showToast('Đã xuất ảnh Poster 9:16 (PNG).', 'success');
-  });
-
-  document.getElementById('btnExportVideo').addEventListener('click', () => {
-    const des = getActiveDesign();
-    const canvas = document.getElementById('studioCanvas');
-    if (!des || !canvas) return;
-    if (typeof canvas.captureStream !== 'function' || typeof MediaRecorder === 'undefined') {
-      showToast('Trình duyệt trên máy chưa hỗ trợ xuất video trực tiếp, hãy dùng Tải Poster PNG.', 'warning');
-      return;
-    }
-
-    const exportBtn = document.getElementById('btnExportVideo');
-    const totalDur = getTotalDesignDuration(des);
-    const mimeCandidates = ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm'];
-    const mimeType = mimeCandidates.find(m => MediaRecorder.isTypeSupported(m)) || '';
-
-    const stream = canvas.captureStream(30);
-    const recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
-    const chunks = [];
-    recorder.ondataavailable = (ev) => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
-    recorder.onstop = () => {
-      const ext = (mimeType && mimeType.includes('mp4')) ? 'mp4' : 'webm';
-      const blob = new Blob(chunks, { type: mimeType || 'video/webm' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${(des.title || 'tiktok-video').replace(/\s+/g, '-').toLowerCase()}.${ext}`;
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 4000);
-      exportBtn.disabled = false;
-      exportBtn.textContent = 'Xuất Video';
-      showToast(`Đã xuất xong Video 9:16 (.${ext})!`, 'success');
-    };
-
-    exportBtn.disabled = true;
-    exportBtn.textContent = 'Đang kết xuất...';
-    showToast(`Đang ghi hình ${totalDur.toFixed(1)}s video...`, 'info');
-
-    const prevLoop = studioRuntime.loopPlay;
-    const prevSafe = studioRuntime.showSafeZone;
-    studioRuntime.loopPlay = false;
-    studioRuntime.showSafeZone = false;
-    studioRuntime.currentTime = 0;
-    studioRuntime.isPlaying = true;
-    studioRuntime.lastFrameTs = 0;
-    recorder.start(200);
-    requestAnimationFrame(studioAnimationLoop);
-
-    setTimeout(() => {
-      studioRuntime.isPlaying = false;
-      studioRuntime.loopPlay = prevLoop;
-      studioRuntime.showSafeZone = prevSafe;
-      document.getElementById('btnPlayPause').textContent = '▶ Phát thử';
-      drawStudioCanvas();
-      if (recorder.state !== 'inactive') recorder.stop();
-    }, Math.ceil(totalDur * 1000) + 150);
-  });
-
-  document.getElementById('btnPushToScheduler').addEventListener('click', () => {
-    const des = getActiveDesign();
-    if (!des) return;
-    des.updatedAt = 'Vừa xong';
-    des.thumbnail = renderThumbnailDataUrl(des);
-    saveState();
-    openSchedulerModal({ presetDesignId: des.id });
   });
 
   // Accounts
@@ -3441,8 +1927,8 @@ input[type="range"] {
     if (!acc) return;
 
     if (act === 'schedule') openSchedulerModal({ presetAccountIds: [acc.id] });
-    else if (act === 'design') { switchMainTab('studio'); showToast(`Đang thiết kế video cho kênh ${acc.handle}.`, 'info'); }
-    else if (act === 'refresh') { acc.status = 'connected'; saveState(); renderAccountsView(); showToast(`Đã làm mới OAuth Token cho ${acc.handle}.`, 'success'); }
+    else if (act === 'sync') syncTikTokWithBackend({ accessToken: acc.accessToken, targetAccountId: acc.id });
+    else if (act === 'refresh') { acc.status = 'connected'; saveState(); renderAccountsView(); showToast(`Đã làm mới trạng thái cho ${acc.handle}.`, 'success'); }
     else if (act === 'edit') openAccountModal(acc.id);
     else if (act === 'delete') {
       if (state.accounts.length <= 1) { showToast('Cần giữ lại ít nhất 1 tài khoản.', 'warning'); return; }
@@ -3451,36 +1937,21 @@ input[type="range"] {
       saveState();
       renderGlobalAccountDropdown();
       renderAccountsView();
-      showToast(`Đã ngắt kết nối kênh ${acc.handle}.`, 'warning');
+      showToast(`Đã xóa kênh ${acc.handle}.`, 'warning');
     }
   });
 
-  document.getElementById('heatmapContainer').addEventListener('click', (e) => {
-    const btn = e.target.closest('.heatmap-cell');
-    if (btn) openSchedulerModal({ presetDate: btn.dataset.hmdate, presetTime: btn.dataset.hmtime });
-  });
-
-  // Scheduler Modal
+  // Scheduler Modal & Video Upload
   document.getElementById('btnCloseSchedModal').addEventListener('click', closeSchedulerModal);
   document.getElementById('btnCancelSchedModal').addEventListener('click', closeSchedulerModal);
   document.getElementById('chkStaggerPosts').addEventListener('change', (e) => {
     document.getElementById('staggerIntervalWrap').classList.toggle('hidden', !e.target.checked);
   });
-  document.getElementById('btnOpenDesignFromModal').addEventListener('click', () => {
-    const desId = document.getElementById('selAttachDesign').value;
-    if (desId) studioRuntime.activeDesignId = desId;
-    closeSchedulerModal();
-    switchMainTab('studio');
-  });
 
   document.querySelectorAll('.golden-hour-btn').forEach(btn => {
     btn.addEventListener('click', () => { document.getElementById('inpSchedTime').value = btn.dataset.ghour; });
   });
-  document.getElementById('btnInsertHook').addEventListener('click', () => {
-    const hook = HIGH_CONV_HOOKS[Math.floor(Math.random() * HIGH_CONV_HOOKS.length)];
-    const area = document.getElementById('txtSchedCaption');
-    area.value = `${hook}\n${area.value}`.trim();
-  });
+
   document.querySelectorAll('.hash-gen-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const tags = HASHTAG_PRESETS[btn.dataset.tagcat] || '';
@@ -3488,33 +1959,6 @@ input[type="range"] {
       area.value = `${area.value.trim()} ${tags}`.trim();
     });
   });
-
-  // Direct Video Upload in Scheduler Modal
-  let pendingUploadedVideo = null;
-  function resetSchedVideoUi(existingName = '') {
-    const infoEl = document.getElementById('schedVideoFileInfo');
-    const clearBtn = document.getElementById('btnClearSchedVideo');
-    const previewWrap = document.getElementById('schedVideoPreviewWrap');
-    const previewEl = document.getElementById('schedVideoPreview');
-    const fileInp = document.getElementById('inpSchedVideoFile');
-    if (fileInp) fileInp.value = '';
-    if (existingName) {
-      infoEl.textContent = `Video đính kèm: ${existingName}`;
-      clearBtn.classList.remove('hidden');
-      if (pendingUploadedVideo && pendingUploadedVideo.url) {
-        previewEl.src = pendingUploadedVideo.url;
-        previewWrap.classList.remove('hidden');
-      } else {
-        previewWrap.classList.add('hidden');
-      }
-    } else {
-      pendingUploadedVideo = null;
-      infoEl.textContent = 'Chưa chọn file video từ máy — đang dùng video từ Xưởng Thiết Kế bên dưới.';
-      clearBtn.classList.add('hidden');
-      previewWrap.classList.add('hidden');
-      previewEl.removeAttribute('src');
-    }
-  }
 
   document.getElementById('inpSchedVideoFile').addEventListener('change', (e) => {
     const file = e.target.files[0];
@@ -3536,7 +1980,6 @@ input[type="range"] {
     if (!checked.length) { showToast('Vui lòng chọn ít nhất 1 tài khoản TikTok.', 'warning'); return; }
 
     const editId = document.getElementById('editPostId').value;
-    const designId = document.getElementById('selAttachDesign').value;
     const baseDate = document.getElementById('inpSchedDate').value;
     const baseTime = document.getElementById('inpSchedTime').value;
     const caption = document.getElementById('txtSchedCaption').value.trim();
@@ -3550,7 +1993,7 @@ input[type="range"] {
 
     if (editId) {
       const post = state.posts.find(p => p.id === editId);
-      if (post) Object.assign(post, { accountId: checked[0], designId, uploadedVideoName: uploadedVideoName || post.uploadedVideoName || '', date: baseDate, time: baseTime, caption, product, privacy, status, allowComment, allowDuet, allowStitch });
+      if (post) Object.assign(post, { accountId: checked[0], uploadedVideoName: uploadedVideoName || post.uploadedVideoName || '', date: baseDate, time: baseTime, caption, product, privacy, status, allowComment, allowDuet, allowStitch });
       showToast('Đã cập nhật lịch đăng bài.', 'success');
     } else {
       const useStagger = document.getElementById('chkStaggerPosts').checked;
@@ -3561,7 +2004,8 @@ input[type="range"] {
         dt.setHours(hh, mm + idx * stepMin, 0, 0);
         state.posts.push({
           id: `post-${Date.now()}-${idx}`,
-          accountId: accId, designId, uploadedVideoName,
+          accountId: accId,
+          uploadedVideoName,
           date: formatYMD(dt),
           time: `${String(dt.getHours()).padStart(2, '0')}:${String(dt.getMinutes()).padStart(2, '0')}`,
           status, caption, product, privacy, allowComment, allowDuet, allowStitch
@@ -3578,7 +2022,6 @@ input[type="range"] {
   });
 
   // TikTok Developer API & OAuth 2.0 Modal
-  const API_CFG_KEY = 'tikflow_tiktok_api_cfg_v1';
   function loadApiCfg() {
     try { return JSON.parse(safeStorage.get(API_CFG_KEY) || '{}') || {}; } catch (e) { return {}; }
   }
@@ -3607,6 +2050,104 @@ input[type="range"] {
     document.getElementById('modalTikTokApi').classList.remove('open');
   }
 
+  async function syncTikTokWithBackend({ code = '', accessToken = '', targetAccountId = '' } = {}) {
+    const cfg = loadApiCfg();
+    const backendUrl = (cfg.backendUrl || '').trim();
+    if (!backendUrl) {
+      showToast('Chưa có Backend API URL để đổi token và lấy dữ liệu thật từ TikTok.', 'warning');
+      return;
+    }
+    try {
+      showToast('Đang đồng bộ Follower & bài đăng từ TikTok...', 'info');
+      const res = await fetch(backendUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: code ? 'exchange' : 'sync',
+          code,
+          accessToken,
+          redirectUri: getDefaultRedirectUri()
+        })
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        showToast(data.error || 'Đồng bộ TikTok thất bại.', 'error');
+        return;
+      }
+
+      const u = data.user || {};
+      const handle = u.username ? (u.username.startsWith('@') ? u.username : `@${u.username}`) : '@tiktok.user';
+      let acc = targetAccountId
+        ? state.accounts.find(a => a.id === targetAccountId)
+        : state.accounts.find(a => (u.open_id && a.openId === u.open_id) || a.handle.toLowerCase() === handle.toLowerCase());
+
+      if (!acc) {
+        acc = {
+          id: 'acc-' + Date.now(),
+          openId: u.open_id || '',
+          handle,
+          name: u.display_name || handle,
+          niche: 'Tài khoản TikTok thật',
+          group: 'Xây kênh',
+          followers: Number(u.follower_count || 0),
+          likes: Number(u.likes_count || 0),
+          er: 0,
+          goldenHours: '11:30, 20:00',
+          proxy: 'TikTok OAuth',
+          status: 'connected',
+          autoPublish: true,
+          avatarUrl: u.avatar_url || '',
+          accessToken: data.accessToken,
+          color: '#e11d48'
+        };
+        state.accounts.unshift(acc);
+      } else {
+        Object.assign(acc, {
+          openId: u.open_id || acc.openId,
+          handle,
+          name: u.display_name || acc.name,
+          followers: Number(u.follower_count ?? acc.followers),
+          likes: Number(u.likes_count ?? acc.likes),
+          avatarUrl: u.avatar_url || acc.avatarUrl,
+          accessToken: data.accessToken,
+          status: 'connected'
+        });
+      }
+
+      const videos = Array.isArray(data.videos) ? data.videos : [];
+      let importedCount = 0;
+      videos.forEach(v => {
+        if (state.posts.some(p => p.tiktokVideoId === v.id)) return;
+        const dt = v.create_time ? new Date(Number(v.create_time) * 1000) : new Date();
+        state.posts.push({
+          id: `post-tt-${v.id}`,
+          tiktokVideoId: v.id,
+          accountId: acc.id,
+          uploadedVideoName: `TikTok Live (${formatCompactNum(v.view_count || 0)} views · ${formatCompactNum(v.like_count || 0)} ♥)`,
+          date: formatYMD(dt),
+          time: `${String(dt.getHours()).padStart(2, '0')}:${String(dt.getMinutes()).padStart(2, '0')}`,
+          status: 'published',
+          caption: v.video_description || v.title || 'Video đã đăng trên TikTok',
+          product: '',
+          privacy: 'Công khai',
+          allowComment: true, allowDuet: true, allowStitch: true
+        });
+        importedCount++;
+      });
+
+      cfg.lastAuthCode = '';
+      saveApiCfg(cfg);
+      saveState();
+      renderGlobalAccountDropdown();
+      renderAccountsView();
+      renderSchedulerView();
+      closeTikTokApiModal();
+      showToast(`Đã đồng bộ ${acc.handle}: ${formatCompactNum(acc.followers)} followers, thêm ${importedCount} video!`, 'success');
+    } catch (err) {
+      showToast('Không gọi được Backend API URL: ' + err.message, 'error');
+    }
+  }
+
   document.getElementById('btnOpenTikTokApi').addEventListener('click', openTikTokApiModal);
   document.getElementById('btnCloseApiModal').addEventListener('click', closeTikTokApiModal);
   document.getElementById('btnCancelApiModal').addEventListener('click', closeTikTokApiModal);
@@ -3614,7 +2155,7 @@ input[type="range"] {
     const uri = document.getElementById('inpRedirectUri').value;
     try {
       await navigator.clipboard.writeText(uri);
-      showToast('Đã sao chép Redirect URI để dán vào TikTok Developers!', 'success');
+      showToast('Đã sao chép Redirect URI!', 'success');
     } catch (e) {
       document.getElementById('inpRedirectUri').select();
       document.execCommand('copy');
@@ -3633,10 +2174,26 @@ input[type="range"] {
     showToast('Đã lưu cấu hình TikTok Developer API.', 'success');
   });
 
+  document.getElementById('btnSyncRealData').addEventListener('click', () => {
+    const cfg = loadApiCfg();
+    cfg.backendUrl = document.getElementById('inpBackendApiUrl').value.trim();
+    saveApiCfg(cfg);
+    if (cfg.lastAuthCode) {
+      syncTikTokWithBackend({ code: cfg.lastAuthCode });
+    } else {
+      const connectedAcc = state.accounts.find(a => a.accessToken);
+      if (connectedAcc) {
+        syncTikTokWithBackend({ accessToken: connectedAcc.accessToken, targetAccountId: connectedAcc.id });
+      } else {
+        showToast('Hãy bấm Đăng nhập TikTok thật trước để lấy mã ủy quyền.', 'warning');
+      }
+    }
+  });
+
   document.getElementById('btnStartTikTokOAuth').addEventListener('click', () => {
     const clientKey = document.getElementById('inpTikTokClientKey').value.trim();
     if (!clientKey) {
-      showToast('Vui lòng nhập TikTok Client Key trước khi đăng nhập OAuth.', 'warning');
+      showToast('Vui lòng nhập TikTok Client Key trước.', 'warning');
       return;
     }
     const cfg = loadApiCfg();
@@ -3648,13 +2205,13 @@ input[type="range"] {
     saveApiCfg(cfg);
 
     const redirectUri = encodeURIComponent(getDefaultRedirectUri());
-    const scopeList = cfg.includePublish ? 'user.info.basic,video.upload,video.publish' : 'user.info.basic,video.upload';
+    const scopeList = cfg.includePublish
+      ? 'user.info.basic,user.info.stats,video.list,video.upload,video.publish'
+      : 'user.info.basic,user.info.stats,video.list,video.upload';
     const scopes = encodeURIComponent(scopeList);
-    const authUrl = `https://www.tiktok.com/v2/auth/authorize/?client_key=${encodeURIComponent(clientKey)}&scope=${scopes}&response_type=code&redirect_uri=${redirectUri}&state=${encodeURIComponent(csrfState)}`;
-    window.location.href = authUrl;
+    window.location.href = `https://www.tiktok.com/v2/auth/authorize/?client_key=${encodeURIComponent(clientKey)}&scope=${scopes}&response_type=code&redirect_uri=${redirectUri}&state=${encodeURIComponent(csrfState)}`;
   });
 
-  // Detect TikTok OAuth redirect callback (?code=...&state=...)
   (function checkTikTokOAuthCallback() {
     try {
       const params = new URLSearchParams(window.location.search);
@@ -3664,7 +2221,11 @@ input[type="range"] {
         cfg.lastAuthCode = code;
         saveApiCfg(cfg);
         window.history.replaceState({}, document.title, window.location.pathname);
-        showToast('Đã nhận mã ủy quyền OAuth từ TikTok! Mở Kết nối TikTok API để xem.', 'success');
+        if (cfg.backendUrl) {
+          syncTikTokWithBackend({ code });
+        } else {
+          showToast('Đã nhận mã OAuth từ TikTok! Nhập Backend API URL rồi bấm Đồng bộ dữ liệu.', 'success');
+        }
       }
     } catch (e) {}
   })();
@@ -3692,9 +2253,9 @@ input[type="range"] {
       const colors = ['#e11d48', '#0284c7', '#16a34a', '#0891b2', '#ea580c'];
       state.accounts.push({
         id: 'acc-' + Date.now(), handle, name, niche, group, goldenHours, proxy, autoPublish,
-        followers: 12400, likes: 145000, er: 5.8, status: 'connected', color: colors[state.accounts.length % colors.length]
+        followers: 0, likes: 0, er: 0, status: 'connected', color: colors[state.accounts.length % colors.length]
       });
-      showToast(`Đã kết nối kênh ${handle}.`, 'success');
+      showToast(`Đã thêm kênh ${handle}.`, 'success');
     }
 
     saveState();
@@ -3703,12 +2264,6 @@ input[type="range"] {
     renderAccountsView();
   });
 
-  // Mobile Bottom Nav Listeners
-  document.querySelectorAll('.mob-tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => switchMainTab(btn.dataset.tab));
-  });
-
-  // Register Service Worker for PWA
   if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
