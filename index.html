@@ -1725,6 +1725,11 @@ input[type="range"] {
             </div>
           </div>
 
+          <label class="checkbox-label">
+            <input id="chkIncludePublishScope" type="checkbox" />
+            <span>Yêu cầu thêm quyền <code>video.publish</code> (chỉ bật nếu app đã được bật Direct Post)</span>
+          </label>
+
           <div id="oauthStatusBox" class="panel-box hidden">
             <strong style="font-size:12px;" class="text-success">✓ Đã nhận mã ủy quyền OAuth (Authorization Code) từ TikTok</strong>
             <div id="oauthCodeText" class="muted-text" style="margin-top:4px; word-break:break-all; font-family:monospace;"></div>
@@ -3588,6 +3593,7 @@ input[type="range"] {
     document.getElementById('inpRedirectUri').value = getDefaultRedirectUri();
     document.getElementById('inpTikTokClientKey').value = cfg.clientKey || '';
     document.getElementById('inpBackendApiUrl').value = cfg.backendUrl || '';
+    document.getElementById('chkIncludePublishScope').checked = !!cfg.includePublish;
     const statusBox = document.getElementById('oauthStatusBox');
     if (cfg.lastAuthCode) {
       statusBox.classList.remove('hidden');
@@ -3621,6 +3627,7 @@ input[type="range"] {
     const cfg = loadApiCfg();
     cfg.clientKey = document.getElementById('inpTikTokClientKey').value.trim();
     cfg.backendUrl = document.getElementById('inpBackendApiUrl').value.trim();
+    cfg.includePublish = document.getElementById('chkIncludePublishScope').checked;
     saveApiCfg(cfg);
     closeTikTokApiModal();
     showToast('Đã lưu cấu hình TikTok Developer API.', 'success');
@@ -3635,12 +3642,14 @@ input[type="range"] {
     const cfg = loadApiCfg();
     cfg.clientKey = clientKey;
     cfg.backendUrl = document.getElementById('inpBackendApiUrl').value.trim();
+    cfg.includePublish = document.getElementById('chkIncludePublishScope').checked;
     const csrfState = 'tikflow_' + Math.random().toString(36).slice(2, 12);
     cfg.oauthState = csrfState;
     saveApiCfg(cfg);
 
     const redirectUri = encodeURIComponent(getDefaultRedirectUri());
-    const scopes = encodeURIComponent('user.info.basic,video.upload,video.publish');
+    const scopeList = cfg.includePublish ? 'user.info.basic,video.upload,video.publish' : 'user.info.basic,video.upload';
+    const scopes = encodeURIComponent(scopeList);
     const authUrl = `https://www.tiktok.com/v2/auth/authorize/?client_key=${encodeURIComponent(clientKey)}&scope=${scopes}&response_type=code&redirect_uri=${redirectUri}&state=${encodeURIComponent(csrfState)}`;
     window.location.href = authUrl;
   });
