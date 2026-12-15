@@ -1,10 +1,13 @@
-export default async function handler(req, res) {
+module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+  res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
   if (req.method === 'OPTIONS') {
     return res.status(200).end();
+  }
+  if (req.method === 'GET') {
+    return res.status(200).json({ ok: true, message: 'TikFlow Backend API is running!' });
   }
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
@@ -75,14 +78,14 @@ export default async function handler(req, res) {
       accessToken: token,
       refreshToken: tokenPayload ? tokenPayload.refresh_token : undefined,
       expiresIn: tokenPayload ? tokenPayload.expires_in : undefined,
-      user: userJson?.data?.user || null,
-      videos: vidJson?.data?.videos || [],
+      user: userJson && userJson.data ? userJson.data.user : null,
+      videos: vidJson && vidJson.data ? (vidJson.data.videos || []) : [],
       warnings: {
-        userError: userJson?.error?.code !== 'ok' ? userJson?.error : null,
-        videoError: vidJson?.error?.code !== 'ok' ? vidJson?.error : null
+        userError: userJson && userJson.error && userJson.error.code !== 'ok' ? userJson.error : null,
+        videoError: vidJson && vidJson.error && vidJson.error.code !== 'ok' ? vidJson.error : null
       }
     });
   } catch (err) {
     return res.status(500).json({ error: err.message || 'Lỗi máy chủ nội bộ' });
   }
-}
+};
